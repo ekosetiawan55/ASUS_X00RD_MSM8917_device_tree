@@ -1,0 +1,16 @@
+# TWRP-specific flags for ASUS_X00RD
+# syntax: <mount point> flags=<key>[=<value>];<key>[=<value>]...
+
+/boot          flags=display="Boot";backup=1;flashimg=1
+/recovery      flags=display="Recovery";backup=1;flashimg=1
+/system        flags=display="System";backup=1;flashimg=1;wipeingui
+/vendor        flags=display="Vendor";backup=1;flashimg=1;wipeingui
+/cache         flags=display="Cache";backup=1;wipeingui
+/data          flags=display="Data";backup=1;wipeingui;encryptable=footer
+/persist       flags=display="Persist";backup=1
+/firmware      flags=display="Firmware"
+/asusfw        flags=display="AsusFW"
+/xrom          flags=display="Xrom"
+/misc          flags=display="Misc"
+/external_sd   flags=display="MicroSD";storage;wipeingui;removable
+/usb-otg       flags=display="USB-OTG";storage;wipeingui;removable

@@ -1,0 +1,25 @@
+# TWRP fstab v2 for ASUS_X00RD (ZA550KL)
+# mount point   fstype   device                                  [device2]
+#
+# Derived from the stock recovery ramdisk (/etc/recovery.fstab) and
+# /vendor/etc/fstab.qcom, extended with /persist, /firmware and USB OTG.
+# Partition sizes are in BoardConfig.mk (gpt_main0.bin).
+
+/boot          emmc     /dev/block/bootdevice/by-name/boot
+/recovery      emmc     /dev/block/bootdevice/by-name/recovery
+/misc          emmc     /dev/block/bootdevice/by-name/misc
+
+/system        ext4     /dev/block/bootdevice/by-name/system
+/vendor        ext4     /dev/block/bootdevice/by-name/vendor
+/cache         ext4     /dev/block/bootdevice/by-name/cache
+/data          ext4     /dev/block/bootdevice/by-name/userdata
+/persist       ext4     /dev/block/bootdevice/by-name/persist
+
+# modem firmware image (vfat, mounted at /firmware by stock init)
+/firmware      vfat     /dev/block/bootdevice/by-name/modem
+/asusfw        ext4     /dev/block/bootdevice/by-name/asusfw
+/xrom          ext4     /dev/block/bootdevice/by-name/xrom
+
+# external storage
+/external_sd   vfat     /dev/block/mmcblk1p1
+/usb-otg       vfat     /dev/block/sda1
