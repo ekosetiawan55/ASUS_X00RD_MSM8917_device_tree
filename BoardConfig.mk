@@ -1,21 +1,25 @@
 #
 # Device tree: ASUS_X00RD (ASUS ZenFone Lite L1 / ZA550KL)
-# SoC: Qualcomm MSM8917 "sorod" (reported by stock as msm8937 family)
-# Stock base: Android 8.0.0 / OPR1.170623.032 / WW_Phone-15.01.1911.130-20191031
+# SoC: Qualcomm MSM8937 family ("sorod") - Adreno 308
+# Stock base: Android 10 (Q) / QKQ1.191002.002 / WW_X00RD-17.07.2003.405-20200330
 #
-# All values below are derived from the stock firmware (boot.img header,
-# gpt_main0.bin) - see ../../../../dokumentasi.md for the evidence.
+# All values below are derived from the stock firmware package
+# UL-ASUS_X00R-WW-AOSP-17.07.2003.405-user.zip (see README.md for the
+# evidence: boot.img header, system/vendor images, fstab.qcom, GPT).
+#
+# This tree replaces the old Android 8.1/TWRP tree: it targets AOSP 10,
+# keeps the stock vendor partition (Treble) and uses the stock A10 kernel.
 #
 
 DEVICE_PATH := device/asus/ASUS_X00RD
 
 # ------------------------------------------------------------------ platform
-TARGET_ARCH            := arm64
-TARGET_ARCH_VARIANT    := armv8-a
-TARGET_CPU_ABI         := arm64-v8a
-TARGET_CPU_VARIANT     := cortex-a53
+TARGET_ARCH               := arm64
+TARGET_ARCH_VARIANT       := armv8-a
+TARGET_CPU_ABI            := arm64-v8a
+TARGET_CPU_VARIANT        := cortex-a53
 TARGET_CPU_VARIANT_RUNTIME := cortex-a53
-TARGET_CPU_SMP         := true
+TARGET_CPU_SMP            := true
 
 TARGET_2ND_ARCH        := arm
 TARGET_2ND_ARCH_VARIANT := armv7-a-neon
@@ -34,31 +38,36 @@ TARGET_USES_QCOM_BSP      := true
 BOARD_USES_QCOM_HARDWARE   := true
 QCOM_HARDWARE_VARIANT      := msm8937
 
-TARGET_OTA_ASSERT_DEVICE := ASUS_X00RD,ZA550KL
+TARGET_OTA_ASSERT_DEVICE := ASUS_X00RD,ZA550KL,WW_X00RD
 TARGET_COPY_OUT_VENDOR   := vendor
 
+# Android 10 system-as-root: the system image is the rootfs and boot.img
+# carries no ramdisk (stock boot.img header: ramdisk_size = 0).
+BOARD_BUILD_SYSTEM_ROOT_IMAGE := true
+
+# Extra mount points/directories that live in the rootfs on the stock device.
+BOARD_ROOT_EXTRA_FOLDERS := asusfw xrom
+
 # ------------------------------------------------------------------- kernel
-# From boot.img/recovery.img header (Android boot image v0, page 2048):
+# From stock boot.img header (Android boot image v0, page size 2048):
 #   kernel_addr 0x80008000  ramdisk_addr 0x81000000  tags_addr 0x80000100
 #   second_addr 0x80f00000
-# mkbootimg computes: kernel = base + 0x00008000, ramdisk = base + 0x01000000,
-# second = base + 0x00f00000, tags = base + 0x00000100.
-BOARD_KERNEL_BASE          := 0x80000000
-BOARD_KERNEL_PAGESIZE      := 2048
-BOARD_KERNEL_TAGS_OFFSET   := 0x00000100
-BOARD_RAMDISK_OFFSET      := 0x01000000
-BOARD_SECOND_OFFSET       := 0x00f00000
-BOARD_KERNEL_CMDLINE       := console=ttyHSL0,115200,n8 androidboot.console=ttyHSL0 androidboot.hardware=qcom msm_rtb.filter=0x237 ehci-hcd.park=3 lpm_levels.sleep_disabled=1 androidboot.bootdevice=7824900.sdhci earlycon=msm_hsl_uart,0x78B0000 buildvariant=user
+# kernel is Image.gz followed by the Qualcomm DTB collection (Image.gz-dtb),
+# stored intact in prebuilt/kernel so the bootloader can pick the right DTB.
+BOARD_KERNEL_BASE        := 0x80000000
+BOARD_KERNEL_PAGESIZE    := 2048
+BOARD_KERNEL_TAGS_OFFSET := 0x00000100
+BOARD_RAMDISK_OFFSET     := 0x01000000
+BOARD_SECOND_OFFSET      := 0x00f00000
+BOARD_KERNEL_CMDLINE     := console=ttyHSL0,115200,n8 androidboot.console=ttyHSL0 androidboot.hardware=qcom msm_rtb.filter=0x237 ehci-hcd.park=3 lpm_levels.sleep_disabled=1 androidboot.bootdevice=7824900.sdhci earlycon=msm_hsl_uart,0x78B0000 androidboot.usbconfigfs=false firmware_class.path=/vendor/firmware_mnt/image loop.max_part=7
 
-# Kernel region = gzip arm64 Image followed by 96 Qualcomm DTBs (no padding).
-# Keeping the blob intact lets the bootloader pick the right DTB by
-# qcom,msm-id / qcom,board-id exactly like the stock boot image.
-TARGET_PREBUILT_KERNEL     := $(DEVICE_PATH)/prebuilt/kernel
-BOARD_KERNEL_IMAGE_NAME   := Image.gz-dtb
+TARGET_PREBUILT_KERNEL      := $(DEVICE_PATH)/prebuilt/kernel
+BOARD_KERNEL_IMAGE_NAME    := Image.gz-dtb
 BOARD_INCLUDE_DTB_IN_BOOTIMG := false
 
 # ---------------------------------------------------------------- partitions
-# Sizes from gpt_main0.bin (sector = 512 bytes)
+# Sizes from the stock GPT (sector = 512 bytes). The system and vendor
+# images in the A10 OTA match these exactly.
 BOARD_BOOTIMAGE_PARTITION_SIZE     := 67108864    # 64 MiB
 BOARD_RECOVERYIMAGE_PARTITION_SIZE := 67108864    # 64 MiB
 BOARD_SYSTEMIMAGE_PARTITION_SIZE   := 3460300800  # 3300 MiB
@@ -72,8 +81,11 @@ BOARD_SYSTEMIMAGE_FILE_SYSTEM_TYPE := ext4
 BOARD_VENDORIMAGE_FILE_SYSTEM_TYPE := ext4
 BOARD_CACHEIMAGE_FILE_SYSTEM_TYPE  := ext4
 TARGET_USERIMAGES_USE_EXT4         := true
-TARGET_USERIMAGES_USE_F2FS         := false
-TARGET_USES_MKE2FS                := true
+TARGET_USERIMAGES_USE_F2FS        := false
+TARGET_USES_MKE2FS               := true
+
+# No dynamic partitions / super partition, no metadata partition on msm8937.
+BOARD_USES_METADATA_PARTITION := false
 
 # ----------------------------------------------------------------- recovery
 TARGET_RECOVERY_FSTAB       := $(DEVICE_PATH)/recovery.fstab
@@ -99,7 +111,7 @@ TARGET_SCREEN_HEIGHT := 1280
 TARGET_SCREEN_WIDTH  := 720
 
 # --------------------------------------------------------------- sepolicy
-# Stock policy is stored verbatim under sepolicy/ for reference.
-# When building a ROM, point the build at your own sepolicy tree instead.
-BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
-BOARD_PLAT_PRIVATE_SEPOLICY_DIR += $(DEVICE_PATH)/sepolicy/system
+# The stock A10 policy is stored verbatim under sepolicy/system (platform)
+# and sepolicy/vendor for reference. Only sepolicy/device contains custom
+# additions that are compiled into the build.
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/device

@@ -3,4 +3,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/full_ASUS_X00RD.mk
+    $(LOCAL_DIR)/aosp_X00RD.mk

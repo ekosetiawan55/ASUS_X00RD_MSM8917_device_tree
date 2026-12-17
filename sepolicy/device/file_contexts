@@ -1,0 +1,7 @@
+# sepolicy/device - custom policy additions
+#
+# Files in this directory are compiled into the build through
+# BOARD_VENDOR_SEPOLICY_DIRS (see BoardConfig.mk). The stock A10 policy is
+# kept for reference in ../system (platform) and ../vendor (vendor).
+#
+# Add device specific .te / *_contexts files here as needed.

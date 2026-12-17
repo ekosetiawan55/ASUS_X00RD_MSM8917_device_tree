@@ -8,7 +8,8 @@
 /cache         flags=display="Cache";backup=1;wipeingui
 /data          flags=display="Data";backup=1;wipeingui;encryptable=footer
 /persist       flags=display="Persist";backup=1
-/firmware      flags=display="Firmware"
+/vendor/firmware_mnt flags=display="Firmware"
+/vendor/dsp    flags=display="DSP"
 /asusfw        flags=display="AsusFW"
 /xrom          flags=display="Xrom"
 /misc          flags=display="Misc"

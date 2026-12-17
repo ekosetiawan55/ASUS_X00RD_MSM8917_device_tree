@@ -1,97 +1,101 @@
-file	msm-id	board-id	msm8917	model
-00.dtb	0x139 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8940-PMI8950 RCM	no
-01.dtb	0x124 0x0	0xf 0x0	Qualcomm Technologies, Inc. MSM COBALT RUMI	no
-02.dtb	0x125 0x0	0x8 0x2	Qualcomm Technologies, Inc. MSM8953 + PMI8950 IOT MTP	no
-03.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8917-PMI8940 MTP	yes
-04.dtb	0x126 0x0	0x2000b 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8950 QRD SKU1	no
-05.dtb	0x126 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8950 RCM	no
-06.dtb	0x125 0x0	0x2000b 0x0	Qualcomm Technologies, Inc. MSM8953 + PMI8950 QRD SKU3	no
-07.dtb	0x139 0x0	0x1 0x1	Qualcomm Technologies, Inc. MSM8940 External Audio Codec CDP	no
-08.dtb	0x127 0x0	0x8 0x0	Qualcomm Technologies, Inc. APQ8937-PMI8937 MTP	no
-09.dtb	0x139 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8940-PMI8937 RCM	no
-10.dtb	0x108 0x0	0xb 0x0	Qualcomm Technologies, Inc. MSM8952 QRD SKUM	no
-11.dtb	0x139 0x0	0x2000b 0x0	Qualcomm Technologies, Inc. MSM8940-PMI8950 QRD SKU6	no
-12.dtb	0x139 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8940-PMI8940 MTP	no
-13.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x1 0x1	Qualcomm Technologies, Inc. MSM8917 External Audio Codec CDP	yes
-14.dtb	0x139 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8940-PMI8950 CDP	no
-15.dtb	0x126 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8940 CDP	no
-16.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8917-PMI8937 MTP	yes
-17.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8917-PMI8937 CDP	yes
-18.dtb	0x130 0x0	0x8 0x0	Qualcomm Technologies, Inc. APQ8053 + PMI8950 MTP	no
-19.dtb	0x125 0x0	0xc 0x0	Qualcomm Technologies, Inc. MSM8953 IPC	no
-20.dtb	0x124 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM cobalt	no
-21.dtb	0x139 0x0	0x1000b 0x80	Qualcomm Technologies, Inc. MSM8940-PMI8950 QRD SKU7	no
-22.dtb	0x125 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8953 + PMI8940 MTP	no
-23.dtb	0x124 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM cobalt v1	no
-24.dtb	0x139 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8940-PMI8950 MTP	no
-25.dtb	0x124 0x20000	0x10 0x0	Qualcomm Technologies, Inc. MSM COBALT V2 SIM	no
-26.dtb	0x127 0x0	0x1 0x0	Qualcomm Technologies, Inc. APQ8937-PMI8950 CDP	no
-27.dtb	0x130 0x0	0x8 0x2	Qualcomm Technologies, Inc. APQ8053 + PMI8950 IOT MTP	no
-28.dtb	0x133 0x0	0x1 0x3	Qualcomm Technologies, Inc. APQ8017 CDP no-PMI 					with WCD codec/Rome card	no
-29.dtb	0x125 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8953 + PMI8950 CDP	no
-30.dtb	0x130 0x0	0x15 0x1	Qualcomm Technologies, Inc. APQ8053 External Codec RCM	no
-31.dtb	0x127 0x0	0x8 0x0	Qualcomm Technologies, Inc. APQ8937-PMI8950 MTP	no
-32.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x1000b 0xa	Qualcomm Technologies, Inc. MSM8917-PMI8937 QGP TMO	yes
-33.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8917-PMI8940 RCM	yes
-34.dtb	0x126 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8940 MTP	no
-35.dtb	0x125 0x0	0x15 0x1	Qualcomm Technologies, Inc. MSM8953 + PMI8950 Ext Codec RCM	no
-36.dtb	0x139 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8940-PMI8937 MTP	no
-37.dtb	0x125 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8953 + PMI8940 CDP	no
-38.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x1000b 0x0	Qualcomm Technologies, Inc. MSM8917-PMI8937 QRD SKU5	yes
-39.dtb	0x130 0x0	0xc 0x0	Qualcomm Technologies, Inc. APQ8053 IPC	no
-40.dtb	0x133 0x0	0x8 0x0	Qualcomm Technologies, Inc. APQ8017-PMI8950 MTP	no
-41.dtb	0x126 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8937 MTP	no
-42.dtb	0x125 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8953 + PMI8950 MTP	no
-43.dtb	0x125 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8953 + PMI8950 RCM	no
-44.dtb	0x130 0x0	0x1 0x0	Qualcomm Technologies, Inc. APQ8053 + PMI8950 CDP	no
-45.dtb	0x126 0x0	0x3000b 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8950 QRD SKU1 DVT1	no
-46.dtb	0x126 0x0	0x13000b 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8937 QRD SKU2 DVT1	no
-47.dtb	0x133 0x0	0x8 0x0	Qualcomm Technologies, Inc. APQ8017-PMI8937 MTP	no
-48.dtb	0x108 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8952 CDP	no
-49.dtb	0x139 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8940-PMI8940 RCM	no
-50.dtb	0x140 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8920-PMI8937 RCM	no
-51.dtb	0x126 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8950 MTP	no
-52.dtb	0x140 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8920-PMI8937 CDP	no
-53.dtb	0x125 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8953 + PMI8937 MTP	no
-54.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8917-PMI8950 CDP	yes
-55.dtb	0x126 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8950 CDP	no
-56.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8917-PMI8940 CDP	yes
-57.dtb	0x125 0x0	0x8 0x1	Qualcomm Technologies, Inc. MSM8953 + PMI8940 Ext Codec MTP	no
-58.dtb	0x139 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8940-PMI8937 CDP	no
-59.dtb	0x127 0x0	0x1 0x0	Qualcomm Technologies, Inc. APQ8937-PMI8937 CDP	no
-60.dtb	0x124 0x20000	0x1 0x0	Qualcomm Technologies, Inc. MSM cobalt v2	no
-61.dtb	0x108 0x0	0x1 0x1	Qualcomm Technologies, Inc. MSM 8952 External Audio Codec CDP	no
-62.dtb	0x125 0x0	0x10 0x0	Qualcomm Technologies, Inc. MSMTitaninum + PMI8950 Simulator	no
-63.dtb	0x133 0x0	0x1 0x2	Qualcomm Technologies, Inc. APQ8017-PMI8950 CDP 						with WCD codec/Rome card	no
-64.dtb	0x133 0x0	0x1 0x0	Qualcomm Technologies, Inc. APQ8017-PMI8937 CDP	no
-65.dtb	0x133 0x0	0x1 0x0	Qualcomm Technologies, Inc. APQ8017-PMI8950 CDP	no
-66.dtb	0x126 0x0	0xf 0x0	Qualcomm Technologies, Inc. MSM8937 RUMI	no
-67.dtb	0x124 0x20000	0xf 0x0	Qualcomm Technologies, Inc. MSM COBALT V2 RUMI	no
-68.dtb	0x125 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8953 + PMI8937 CDP	no
-69.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8917-PMI8950 MTP	yes
-70.dtb	0x140 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8920-PMI8937 MTP	no
-71.dtb	0x130 0x0	0x8 0x1	Qualcomm Technologies, Inc. APQ8053 + PMI8950 Ext Codec MTP	no
-72.dtb	0x140 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8920-PMI8950 CDP	no
-73.dtb	0x130 0x0	0x15 0x0	Qualcomm Technologies, Inc. APQ8053 RCM	no
-74.dtb	0x140 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8920-PMI8950 MTP	no
-75.dtb	0x126 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8937 RCM	no
-76.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8917-PMI8937 RCM	yes
-77.dtb	0x133 0x0	0x1 0x2	Qualcomm Technologies, Inc. APQ8017-PMI8937 CDP 						with WCD codec/Rome card	no
-78.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0xf 0x0	Qualcomm Technologies, Inc. MSM8917 RUMI	yes
-79.dtb	0x140 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8920-PMI8950 RCM	no
-80.dtb	0x139 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8940-PMI8940 CDP	no
-81.dtb	0x126 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8937 CDP	no
-82.dtb	0x139 0x0	0x1000b 0x80	Qualcomm Technologies, Inc. MSM8940-PMI8940 QRD SKU7	no
-83.dtb	0x125 0x0	0x1 0x1	Qualcomm Technologies, Inc. MSM8953 + PMI8950 CDP	no
-84.dtb	0x140 0x0	0x1 0x1	Qualcomm Technologies, Inc. MSM8920-PMI8950 CDP	no
-85.dtb	0x124 0x20000	0x8 0x0	Qualcomm Technologies, Inc. MSM cobalt v2	no
-86.dtb	0x124 0x0	0x10 0x0	Qualcomm Technologies, Inc. MSM COBALT SIM	no
-87.dtb	0x125 0x0	0x8 0x1	Qualcomm Technologies, Inc. MSM8953 + PMI8937 Ext Codec MTP	no
-88.dtb	0x126 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8940 RCM	no
-89.dtb	0x125 0x0	0xf 0x0	Qualcomm Technologies, Inc. MSM8953 + PMI8950 RUMI	no
-90.dtb	0x140 0x0	0x2000b 0x0	Qualcomm Technologies, Inc. MSM8920-PMI8940 QRD SKU7	no
-91.dtb	0x126 0x0	0x12000b 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8937 QRD SKU2	no
-92.dtb	0x126 0x0	0x1 0x1	Qualcomm Technologies, Inc. MSM8937 External Audio Codec CDP	no
-93.dtb	0x108 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8952 MTP	no
-94.dtb	0x125 0x0	0x8 0x1	Qualcomm Technologies, Inc. MSM8953 + PMI8950 Ext Codec MTP	no
-95.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8917-PMI8950 RCM	yes
+file	msm-id	board-id	model	compatible
+00.dtb	0x126 0x0	0x13000b 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8937 QRD SKU2 DVT1	qcom,msm8937-pmi8937-qrd-sku2, qcom,msm8937-qrd, qcom,msm8937, qcom,qrd
+01.dtb	0x139 0x0	0x1 0x1	Qualcomm Technologies, Inc. MSM8940 External Audio Codec CDP	qcom,msm8940-cdp, qcom,msm8940, qcom,cdp
+02.dtb	0x124 0x20000	0x1 0x0	Qualcomm Technologies, Inc. MSM cobalt v2	qcom,msmcobalt-cdp, qcom,msmcobalt, qcom,cdp
+03.dtb	0x133 0x0	0x1 0x2	Qualcomm Technologies, Inc. APQ8017-PMI8950 CDP 						with WCD codec/Rome card	qcom,apq8017-cdp, qcom,apq8017, qcom,cdp
+04.dtb	0x125 0x0	0x2000b 0x0	Qualcomm Technologies, Inc. MSM8953 + PMI8950 QRD SKU3	qcom,msm8953-qrd-sku3, qcom,msm8953-qrd, qcom,msm8953, qcom,qrd
+05.dtb	0x130 0x0	0x102000a 0x0	Qualcomm Technologies, Inc. APQ8053 Lite DragonBoard	qcom,apq8053-lite-dragonboard, qcom,apq8053, qcom,dragonboard
+06.dtb	0x140 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8920-PMI8937 MTP	qcom,msm8920-mtp, qcom,msm8920, qcom,mtp
+07.dtb	0x125 0x0	0x10 0x0	Qualcomm Technologies, Inc. MSMTitaninum + PMI8950 Simulator	qcom,msm8953-sim, qcom,msm8953, qcom,sim
+08.dtb	0x125 0x0	0x15 0x1	Qualcomm Technologies, Inc. MSM8953 + PMI8950 Ext Codec RCM	qcom,msm8953-cdp, qcom,msm8953, qcom,cdp
+09.dtb	0x130 0x0	0xc 0x0	Qualcomm Technologies, Inc. APQ8053 IPC	qcom,apq8053-ipc, qcom,apq8053, qcom,ipc
+10.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8917-PMI8940 RCM	qcom,msm8917-cdp, qcom,msm8917, qcom,cdp
+11.dtb	0x139 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8940-PMI8940 MTP	qcom,msm8940-mtp, qcom,msm8940, qcom,mtp
+12.dtb	0x133 0x0	0x1 0x0	Qualcomm Technologies, Inc. APQ8017-PMI8950 CDP	qcom,apq8017-cdp, qcom,apq8017, qcom,cdp
+13.dtb	0x130 0x0	0x103000a 0x0	Qualcomm Technologies, Inc. APQ8053 Lite DragonBoard V2.0	qcom,apq8053-lite-dragonboard, qcom,apq8053, qcom,dragonboard
+14.dtb	0x125 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8953 + PMI8950 CDP	qcom,msm8953-cdp, qcom,msm8953, qcom,cdp
+15.dtb	0x140 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8920-PMI8950 MTP	qcom,msm8920-mtp, qcom,msm8920, qcom,mtp
+16.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8917-PMI8937 RCM	qcom,msm8917-cdp, qcom,msm8917, qcom,cdp
+17.dtb	0x127 0x0	0x8 0x0	Qualcomm Technologies, Inc. APQ8937-PMI8937 MTP	qcom,apq8037-mtp, qcom,apq8037, qcom,mtp
+18.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x1 0x4	Qualcomm Technologies, Inc. MSM8917-PMI8950 CDP ML Touch	qcom,msm8917-cdp, qcom,msm8917, qcom,cdp
+19.dtb	0x127 0x0	0x1 0x0	Qualcomm Technologies, Inc. APQ8937-PMI8937 CDP	qcom,apq8037-cdp, qcom,apq8037, qcom,cdp
+20.dtb	0x139 0x0	0x1000b 0x80	Qualcomm Technologies, Inc. MSM8940-PMI8940 QRD SKU7	qcom,msm8940-qrd-sku7, qcom,msm8940-qrd, qcom,msm8940, qcom,qrd
+21.dtb	0x140 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8920-PMI8937 CDP	qcom,msm8920-cdp, qcom,msm8920, qcom,cdp
+22.dtb	0x126 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8950 MTP	qcom,msm8937-mtp, qcom,msm8937, qcom,mtp
+23.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8917-PMI8950 CDP	qcom,msm8917-cdp, qcom,msm8917, qcom,cdp
+24.dtb	0x127 0x0	0x1 0x0	Qualcomm Technologies, Inc. APQ8937-PMI8950 CDP	qcom,apq8037-cdp, qcom,apq8037, qcom,cdp
+25.dtb	0x133 0x0	0x1 0x3	Qualcomm Technologies, Inc. APQ8017 CDP no-PMI 					with WCD codec/Rome card	qcom,apq8017-cdp, qcom,apq8017, qcom,cdp
+26.dtb	0x126 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8937 MTP	qcom,msm8937-mtp, qcom,msm8937, qcom,mtp
+27.dtb	0x133 0x0	0x1 0x0	Qualcomm Technologies, Inc. APQ8017-PMI8937 CDP	qcom,apq8017-cdp, qcom,apq8017, qcom,cdp
+28.dtb	0x125 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8953 + PMI8937 CDP	qcom,msm8953-cdp, qcom,msm8953, qcom,cdp
+29.dtb	0x133 0x0	0x8 0x0	Qualcomm Technologies, Inc. APQ8017-PMI8937 MTP	qcom,apq8017-mtp, qcom,apq8017, qcom,mtp
+30.dtb	0x108 0x0	0x1 0x1	Qualcomm Technologies, Inc. MSM 8952 External Audio Codec CDP	qcom,msm8952-cdp, qcom,msm8952, qcom,cdp
+31.dtb	0x130 0x0	0x8 0x1	Qualcomm Technologies, Inc. APQ8053 + PMI8950 Ext Codec MTP	qcom,apq8053-mtp, qcom,apq8053, qcom,mtp
+32.dtb	0x140 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8920-PMI8950 RCM	qcom,msm8920-cdp, qcom,msm8920, qcom,cdp
+33.dtb	0x140 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8920-PMI8950 CDP	qcom,msm8920-cdp, qcom,msm8920, qcom,cdp
+34.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0xf 0x0	Qualcomm Technologies, Inc. MSM8917 RUMI	qcom,msm8917-rumi, qcom,msm8917, qcom,rumi
+35.dtb	0x125 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8953 + PMI8940 CDP	qcom,msm8953-cdp, qcom,msm8953, qcom,cdp
+36.dtb	0x126 0x0	0x12000b 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8937 QRD SKU2	qcom,msm8937-pmi8937-qrd-sku2, qcom,msm8937-qrd, qcom,msm8937, qcom,qrd
+37.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x1000b 0xa	Qualcomm Technologies, Inc. MSM8917-PMI8937 QGP TMO	qcom,msm8917-qgp-tmo, qcom,msm8917-qrd, qcom,msm8917, qcom,qrd
+38.dtb	0x130 0x0	0x1 0x0	Qualcomm Technologies, Inc. APQ8053 + PMI8950 CDP	qcom,apq8053-cdp, qcom,apq8053, qcom,cdp
+39.dtb	0x133 0x0	0x1 0x2	Qualcomm Technologies, Inc. APQ8017-PMI8937 CDP 						with WCD codec/Rome card	qcom,apq8017-cdp, qcom,apq8017, qcom,cdp
+40.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x1000b 0x0	Qualcomm Technologies, Inc. MSM8917-PMI8937 QRD SKU5	qcom,msm8917-qrd-sku5, qcom,msm8917-qrd, qcom,msm8917, qcom,qrd
+41.dtb	0x130 0x0	0x15 0x0	Qualcomm Technologies, Inc. APQ8053 RCM	qcom,apq8053-cdp, qcom,apq8053, qcom,cdp
+42.dtb	0x126 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8937 CDP	qcom,msm8937-cdp, qcom,msm8937, qcom,cdp
+43.dtb	0x124 0x0	0x10 0x0	Qualcomm Technologies, Inc. MSM COBALT SIM	qcom,msmcobalt-sim, qcom,msmcobalt, qcom,sim
+44.dtb	0x125 0x0	0xc 0x0	Qualcomm Technologies, Inc. MSM8953 IPC	qcom,msm8953-ipc, qcom,msm8953, qcom,ipc
+45.dtb	0x125 0x0	0x8 0x1	Qualcomm Technologies, Inc. MSM8953 + PMI8940 Ext Codec MTP	qcom,msm8953-mtp, qcom,msm8953, qcom,mtp
+46.dtb	0x126 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8937 RCM	qcom,msm8937-cdp, qcom,msm8937, qcom,cdp
+47.dtb	0x139 0x0	0x2000b 0x0	Qualcomm Technologies, Inc. MSM8940-PMI8950 QRD SKU6	qcom,msm8940-qrd-sku6, qcom,msm8940-qrd, qcom,msm8940, qcom,qrd
+48.dtb	0x130 0x0	0x15 0x1	Qualcomm Technologies, Inc. APQ8053 External Codec RCM	qcom,apq8053-cdp, qcom,apq8053, qcom,cdp
+49.dtb	0x140 0x0	0x2000b 0x0	Qualcomm Technologies, Inc. MSM8920-PMI8940 QRD SKU7	qcom,msm8920-qrd-sku7, qcom,msm8920-qrd, qcom,msm8920, qcom,qrd
+50.dtb	0x130 0x0	0x8 0x2	Qualcomm Technologies, Inc. APQ8053 + PMI8950 IOT MTP	qcom,apq8053-mtp, qcom,apq8053, qcom,mtp
+51.dtb	0x124 0x0	0xf 0x0	Qualcomm Technologies, Inc. MSM COBALT RUMI	qcom,msmcobalt-rumi, qcom,msmcobalt, qcom,rumi
+52.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8917-PMI8937 CDP	qcom,msm8917-cdp, qcom,msm8917, qcom,cdp
+53.dtb	0x139 0x0	0x1000b 0x80	Qualcomm Technologies, Inc. MSM8940-PMI8950 QRD SKU7	qcom,msm8940-qrd-sku7, qcom,msm8940-qrd, qcom,msm8940, qcom,qrd
+54.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8917-PMI8950 RCM	qcom,msm8917-cdp, qcom,msm8917, qcom,cdp
+55.dtb	0x126 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8950 RCM	qcom,msm8937-cdp, qcom,msm8937, qcom,cdp
+56.dtb	0x124 0x20000	0x8 0x0	Qualcomm Technologies, Inc. MSM cobalt v2	qcom,msmcobalt-mtp, qcom,msmcobalt, qcom,mtp
+57.dtb	0x139 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8940-PMI8950 MTP	qcom,msm8940-mtp, qcom,msm8940, qcom,mtp
+58.dtb	0x139 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8940-PMI8940 RCM	qcom,msm8940-cdp, qcom,msm8940, qcom,cdp
+59.dtb	0x125 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8953 + PMI8937 MTP	qcom,msm8953-mtp, qcom,msm8953, qcom,mtp
+60.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x1 0x1	Qualcomm Technologies, Inc. MSM8917 External Audio Codec CDP	qcom,msm8917-cdp, qcom,msm8917, qcom,cdp
+61.dtb	0x139 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8940-PMI8950 RCM	qcom,msm8940-cdp, qcom,msm8940, qcom,cdp
+62.dtb	0x139 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8940-PMI8937 MTP	qcom,msm8940-mtp, qcom,msm8940, qcom,mtp
+63.dtb	0x140 0x0	0x1 0x1	Qualcomm Technologies, Inc. MSM8920-PMI8950 CDP	qcom,msm8920-cdp, qcom,msm8920, qcom,cdp
+64.dtb	0x126 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8940 RCM	qcom,msm8937-cdp, qcom,msm8937, qcom,cdp
+65.dtb	0x139 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8940-PMI8937 RCM	qcom,msm8940-cdp, qcom,msm8940, qcom,cdp
+66.dtb	0x130 0x0	0x103010a 0x0	Qualcomm Technologies, Inc. APQ8053 Lite + Ext Codec DragonBoard V2.0	qcom,apq8053-lite-dragonboard, qcom,apq8053, qcom,dragonboard
+67.dtb	0x126 0x0	0xf 0x0	Qualcomm Technologies, Inc. MSM8937 RUMI	qcom,msm8937-rumi, qcom,msm8937, qcom,rumi
+68.dtb	0x126 0x0	0x2000b 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8950 QRD SKU1	qcom,msm8937-pmi8950-qrd-sku1, qcom,msm8937-qrd, qcom,msm8937, qcom,qrd
+69.dtb	0x127 0x0	0x8 0x0	Qualcomm Technologies, Inc. APQ8937-PMI8950 MTP	qcom,apq8037-mtp, qcom,apq8037, qcom,mtp
+70.dtb	0x124 0x20000	0xf 0x0	Qualcomm Technologies, Inc. MSM COBALT V2 RUMI	qcom,msmcobalt-rumi, qcom,msmcobalt, qcom,rumi
+71.dtb	0x125 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8953 + PMI8950 MTP	qcom,msm8953-mtp, qcom,msm8953, qcom,mtp
+72.dtb	0x139 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8940-PMI8940 CDP	qcom,msm8940-cdp, qcom,msm8940, qcom,cdp
+73.dtb	0x139 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8940-PMI8950 CDP	qcom,msm8940-cdp, qcom,msm8940, qcom,cdp
+74.dtb	0x125 0x0	0x1 0x1	Qualcomm Technologies, Inc. MSM8953 + PMI8950 CDP	qcom,msm8953-cdp, qcom,msm8953, qcom,cdp
+75.dtb	0x124 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM cobalt v1	qcom,msmcobalt-mtp, qcom,msmcobalt, qcom,mtp
+76.dtb	0x140 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8920-PMI8937 RCM	qcom,msm8920-cdp, qcom,msm8920, qcom,cdp
+77.dtb	0x130 0x0	0x8 0x0	Qualcomm Technologies, Inc. APQ8053 + PMI8950 MTP	qcom,apq8053-mtp, qcom,apq8053, qcom,mtp
+78.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8917-PMI8940 CDP	qcom,msm8917-cdp, qcom,msm8917, qcom,cdp
+79.dtb	0x126 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8940 MTP	qcom,msm8937-mtp, qcom,msm8937, qcom,mtp
+80.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8917-PMI8950 MTP	qcom,msm8917-mtp, qcom,msm8917, qcom,mtp
+81.dtb	0x133 0x0	0x8 0x0	Qualcomm Technologies, Inc. APQ8017-PMI8950 MTP	qcom,apq8017-mtp, qcom,apq8017, qcom,mtp
+82.dtb	0x125 0x0	0x8 0x1	Qualcomm Technologies, Inc. MSM8953 + PMI8937 Ext Codec MTP	qcom,msm8953-mtp, qcom,msm8953, qcom,mtp
+83.dtb	0x124 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM cobalt	qcom,msmcobalt-cdp, qcom,msmcobalt, qcom,cdp
+84.dtb	0x125 0x0	0x8 0x2	Qualcomm Technologies, Inc. MSM8953 + PMI8950 IOT MTP	qcom,msm8953-mtp, qcom,msm8953, qcom,mtp
+85.dtb	0x126 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8940 CDP	qcom,msm8937-cdp, qcom,msm8937, qcom,cdp
+86.dtb	0x108 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8952 CDP	qcom,msm8952-cdp, qcom,msm8952, qcom,cdp
+87.dtb	0x139 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8940-PMI8937 CDP	qcom,msm8940-cdp, qcom,msm8940, qcom,cdp
+88.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8917-PMI8940 MTP	qcom,msm8917-mtp, qcom,msm8917, qcom,mtp
+89.dtb	0x125 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8953 + PMI8940 MTP	qcom,msm8953-mtp, qcom,msm8953, qcom,mtp
+90.dtb	0x125 0x0	0xf 0x0	Qualcomm Technologies, Inc. MSM8953 + PMI8950 RUMI	qcom,msm8953-rumi, qcom,msm8953, qcom,rumi
+91.dtb	0x12f 0x0 0x134 0x0 0x135 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8917-PMI8937 MTP	qcom,msm8917-mtp, qcom,msm8917, qcom,mtp
+92.dtb	0x126 0x0	0x1 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8950 CDP	qcom,msm8937-cdp, qcom,msm8937, qcom,cdp
+93.dtb	0x108 0x0	0xb 0x0	Qualcomm Technologies, Inc. MSM8952 QRD SKUM	qcom,msm8952-qrd-skum, qcom,msm8952-qrd, qcom,msm8952, qcom,qrd
+94.dtb	0x108 0x0	0x8 0x0	Qualcomm Technologies, Inc. MSM8952 MTP	qcom,msm8952-mtp, qcom,msm8952, qcom,mtp
+95.dtb	0x124 0x20000	0x10 0x0	Qualcomm Technologies, Inc. MSM COBALT V2 SIM	qcom,msmcobalt-sim, qcom,msmcobalt, qcom,sim
+96.dtb	0x125 0x0	0x8 0x1	Qualcomm Technologies, Inc. MSM8953 + PMI8950 Ext Codec MTP	qcom,msm8953-mtp, qcom,msm8953, qcom,mtp
+97.dtb	0x125 0x0	0x15 0x0	Qualcomm Technologies, Inc. MSM8953 + PMI8950 RCM	qcom,msm8953-cdp, qcom,msm8953, qcom,cdp
+98.dtb	0x126 0x0	0x1 0x1	Qualcomm Technologies, Inc. MSM8937 External Audio Codec CDP	qcom,msm8937-cdp, qcom,msm8937, qcom,cdp
+99.dtb	0x126 0x0	0x3000b 0x0	Qualcomm Technologies, Inc. MSM8937-PMI8950 QRD SKU1 DVT1	qcom,msm8937-pmi8950-qrd-sku1, qcom,msm8937-qrd, qcom,msm8937, qcom,qrd

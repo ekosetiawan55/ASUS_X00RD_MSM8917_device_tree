@@ -1,38 +1,58 @@
 # proprietary-files.txt
 #
-# Blobs extracted from the stock vendor image (vendor.img).
-# Stock: ASUS_X00RD / ZA550KL  Android 8.0.0  OPR1.170623.032
-#        WW_Phone-15.01.1911.130-20191031
+# Blobs extracted from the stock vendor image of the ASUS_X00RD
+# (ZenFone Lite L1 / ZA550KL) - Android 10, WW_X00RD-17.07.2003.405.
 # Paths are relative to vendor/asus/ASUS_X00RD/proprietary/
 # Lines starting with '#' are comments (extract-files convention).
 #
-# 3126 entries (2904 regular files, 222 symlinks)
-
-app/CABLService/CABLService.apk
-app/Qmmi/Qmmi.apk
-app/SVIService/SVIService.apk
-app/SecProtect/SecProtect.apk
+# Regenerated from the vendor image inside
+# UL-ASUS_X00R-WW-AOSP-17.07.2003.405-user.zip
+#
+app/CACertService/CACertService.apk
+app/CACertService/oat/arm64/CACertService.odex
+app/CACertService/oat/arm64/CACertService.vdex
+app/CneApp/CneApp.apk
+app/CneApp/oat/arm64/CneApp.odex
+app/CneApp/oat/arm64/CneApp.vdex
+app/ConnectionSecurityService/ConnectionSecurityService.apk
+app/ConnectionSecurityService/oat/arm64/ConnectionSecurityService.odex
+app/ConnectionSecurityService/oat/arm64/ConnectionSecurityService.vdex
+app/IWlanService/IWlanService.apk
+app/IWlanService/oat/arm64/IWlanService.odex
+app/IWlanService/oat/arm64/IWlanService.vdex
+app/QDMA-UI/QDMA-UI.apk
+app/QDMA-UI/oat/arm64/QDMA-UI.odex
+app/QDMA-UI/oat/arm64/QDMA-UI.vdex
+app/QDMA/QDMA.apk
+app/QDMA/oat/arm64/QDMA.odex
+app/QDMA/oat/arm64/QDMA.vdex
+app/SSGTelemetryService/SSGTelemetryService.apk
+app/SSGTelemetryService/oat/arm64/SSGTelemetryService.odex
+app/SSGTelemetryService/oat/arm64/SSGTelemetryService.vdex
 app/TimeService/TimeService.apk
-app/aptxui/aptxui.apk
-app/colorservice/colorservice.apk
+app/TimeService/oat/arm64/TimeService.odex
+app/TimeService/oat/arm64/TimeService.vdex
+app/TrustZoneAccessService/TrustZoneAccessService.apk
+app/TrustZoneAccessService/oat/arm64/TrustZoneAccessService.odex
+app/TrustZoneAccessService/oat/arm64/TrustZoneAccessService.vdex
 bin/ATFWD-daemon
-bin/DR_AP_Service
 bin/KmInstallKeybox
-bin/LKCore
 bin/PktRspTest
-bin/QMESA_64
+bin/SoterProvisioningTool
 bin/StoreKeybox
-bin/WifiLogger_app
 bin/acpi
+bin/adpl
 bin/adsprpcd
 bin/athdiag
 bin/audioflacapp
+bin/awk
 bin/base64
 bin/basename
+bin/bc
 bin/blockdev
-bin/btnvtool
 bin/cal
 bin/cat
+bin/cdsprpcd
 bin/chcon
 bin/chgrp
 bin/chmod
@@ -48,9 +68,11 @@ bin/cnss_diag
 bin/comm
 bin/cp
 bin/cpio
+bin/cplay
 bin/cut
 bin/date
 bin/dd
+bin/devmem
 bin/df
 bin/diag_callback_sample
 bin/diag_dci_sample
@@ -58,11 +80,13 @@ bin/diag_klog
 bin/diag_mdlog
 bin/diag_socket_log
 bin/diag_uart_log
+bin/diff
 bin/dirname
 bin/dmesg
 bin/dos2unix
 bin/dpmQmiMgr
 bin/du
+bin/dumpsys
 bin/e_loop
 bin/echo
 bin/egrep
@@ -76,57 +100,79 @@ bin/file
 bin/find
 bin/flock
 bin/fm_qsoc_patches
+bin/fmconfig
+bin/fmfactorytest
+bin/fmfactorytestserver
+bin/fmt
 bin/free
 bin/fstman
+bin/fsync
 bin/ftmdaemon
-bin/gamed
+bin/ftmtest
 bin/garden_app
+bin/getconf
 bin/getenforce
+bin/getevent
 bin/getprop
 bin/grep
-bin/grep_vendor
 bin/groups
+bin/gunzip
+bin/gzip
 bin/hal_proxy_daemon
 bin/hbtp_daemon
-bin/hci_qcomm_init
 bin/head
-bin/hostapd
 bin/hostapd_cli
-bin/hostapd_cmd
 bin/hostname
 bin/hvdcp_opti
+bin/hw/android.hardware.atrace@1.0-service
 bin/hw/android.hardware.audio@2.0-service
 bin/hw/android.hardware.bluetooth@1.0-service-qti
 bin/hw/android.hardware.camera.provider@2.4-service
-bin/hw/android.hardware.configstore@1.0-service
+bin/hw/android.hardware.cas@1.1-service
+bin/hw/android.hardware.configstore@1.1-service
 bin/hw/android.hardware.drm@1.0-service
-bin/hw/android.hardware.drm@1.0-service.widevine
+bin/hw/android.hardware.drm@1.2-service.clearkey
+bin/hw/android.hardware.drm@1.2-service.widevine
 bin/hw/android.hardware.gatekeeper@1.0-service-qti
+bin/hw/android.hardware.gnss@2.0-service-qti
 bin/hw/android.hardware.graphics.allocator@2.0-service
 bin/hw/android.hardware.graphics.composer@2.1-service
-bin/hw/android.hardware.health@1.0-service
+bin/hw/android.hardware.health@2.0-service
 bin/hw/android.hardware.keymaster@3.0-service-qti
+bin/hw/android.hardware.keymaster@4.0-service-qti
 bin/hw/android.hardware.light@2.0-service
 bin/hw/android.hardware.media.omx@1.0-service
 bin/hw/android.hardware.memtrack@1.0-service
 bin/hw/android.hardware.power@1.0-service
 bin/hw/android.hardware.sensors@1.0-service
 bin/hw/android.hardware.thermal@1.0-service
-bin/hw/android.hardware.usb@1.0-service
 bin/hw/android.hardware.vibrator@1.0-service
 bin/hw/android.hardware.wifi@1.0-service
+bin/hw/capabilityconfigstoretest
+bin/hw/hostapd
+bin/hw/qcrild
 bin/hw/rild
 bin/hw/vendor.display.color@1.0-service
+bin/hw/vendor.ims.airtrigger@1.0-service
+bin/hw/vendor.ims.airtrigger@1.1-service
+bin/hw/vendor.ims.glovemode@1.0-service
 bin/hw/vendor.qti.esepowermanager@1.0-service
-bin/hw/vendor.qti.gnss@1.0-service
-bin/hw/vendor.qti.hardware.iop@1.0-service
-bin/hw/vendor.qti.hardware.perf@1.0-service
+bin/hw/vendor.qti.hardware.alarm@1.0-service
+bin/hw/vendor.qti.hardware.capabilityconfigstore@1.0-service
+bin/hw/vendor.qti.hardware.cryptfshw@1.0-service-qti
+bin/hw/vendor.qti.hardware.factory@1.0-service
+bin/hw/vendor.qti.hardware.perf@2.0-service
 bin/hw/vendor.qti.hardware.qdutils_disp@1.0-service-qti
 bin/hw/vendor.qti.hardware.qteeconnector@1.0-service
+bin/hw/vendor.qti.hardware.soter@1.0-service
 bin/hw/vendor.qti.hardware.tui_comm@1.0-service-qti
 bin/hw/wpa_supplicant
 bin/hwclock
-bin/icm
+bin/i2cdetect
+bin/i2cdump
+bin/i2cget
+bin/i2cset
+bin/iconv
 bin/id
 bin/ifconfig
 bin/ims_rtp_daemon
@@ -145,17 +191,17 @@ bin/init.qcom.post_boot.sh
 bin/init.qcom.sdio.sh
 bin/init.qcom.sensors.sh
 bin/init.qcom.sh
-bin/init.qcom.syspart_fixup.sh
 bin/init.qcom.usb.sh
-bin/init.qcom.wifi.sh
+bin/init.qti.can.sh
 bin/init.qti.fm.sh
 bin/init.qti.ims.sh
-bin/init.wind.adjust_features.sh
+bin/init.qti.qseecomd.sh
 bin/inotifyd
 bin/insmod
-bin/install_wvkbox
+bin/install
 bin/ionice
 bin/iorenice
+bin/ipacm
 bin/ipacm-diag
 bin/irsc_util
 bin/kill
@@ -165,15 +211,18 @@ bin/load_policy
 bin/loc_launcher
 bin/log
 bin/logname
+bin/logwrapper
 bin/losetup
 bin/lowi-server
 bin/ls
 bin/lsmod
 bin/lsof
+bin/lspci
 bin/lsusb
 bin/md5sum
 bin/microcom
 bin/mkdir
+bin/mkfifo
 bin/mknod
 bin/mkswap
 bin/mktemp
@@ -186,12 +235,7 @@ bin/mm-qjpeg-dec-test
 bin/mm-qjpeg-enc-test
 bin/mm-qomx-idec-test
 bin/mm-qomx-ienc-test
-bin/mm-vidc-omx-test
-bin/mmi
-bin/mmi_agent32
-bin/mmi_agent64
-bin/mmi_debug
-bin/mmi_diag
+bin/mmid
 bin/modinfo
 bin/modprobe
 bin/more
@@ -200,33 +244,41 @@ bin/mount_apd.sh
 bin/mountpoint
 bin/msm_irqbalance
 bin/mv
-bin/mykeytest
+bin/nc
+bin/netcat
 bin/netmgrd
 bin/netstat
 bin/nice
 bin/nl
 bin/nohup
+bin/nproc
+bin/nsenter
+bin/nvram_country
 bin/od
 bin/paste
 bin/patch
 bin/pgrep
 bin/pidof
 bin/pkill
+bin/pktlogconf
 bin/pm-proxy
 bin/pm-service
 bin/pmap
 bin/port-bridge
+bin/power_off_alarm
 bin/printenv
 bin/printf
 bin/ps
 bin/ptt_socket_app
 bin/pwd
 bin/qca6234-service.sh
+bin/qdmastatsd
 bin/qjpeg-dma-test
-bin/qmesa.sh
-bin/qmi-framework-tests/check_system_health
 bin/qmi-framework-tests/qmi_test_mt_client_init_instance
 bin/qmi_simple_ril_test
+bin/qrtr-cfg
+bin/qrtr-lookup
+bin/qrtr-ns
 bin/qseecom_sample_client
 bin/qseecomd
 bin/qti
@@ -242,8 +294,9 @@ bin/runcon
 bin/secure_ui_sample_client
 bin/sed
 bin/sendevent
-bin/sensors.qcom
+bin/sensors.qti
 bin/seq
+bin/set_dynamic_prop
 bin/setenforce
 bin/setprop
 bin/setsid
@@ -253,16 +306,21 @@ bin/sha224sum
 bin/sha256sum
 bin/sha384sum
 bin/sha512sum
+bin/sigma_dut
 bin/sleep
 bin/slim_daemon
 bin/sort
+bin/spectraltool
 bin/split
+bin/ssgqmigd
+bin/ssgtzd
 bin/ssr_diag
 bin/ssr_setup
 bin/start
 bin/stat
 bin/stop
 bin/strings
+bin/stty
 bin/subsystem_ramdump
 bin/swapoff
 bin/swapon
@@ -275,12 +333,13 @@ bin/taskset
 bin/tbaseLoader
 bin/tee
 bin/test_diag
+bin/test_module_pproc
 bin/tftp_server
 bin/thermal-engine
 bin/time
 bin/time_daemon
 bin/timeout
-bin/toolbox_vendor
+bin/toolbox
 bin/top
 bin/touch
 bin/toybox_vendor
@@ -293,49 +352,41 @@ bin/umount
 bin/uname
 bin/uniq
 bin/unix2dos
+bin/unlink
 bin/unlockcheck
 bin/unmount_apd.sh
+bin/unshare
 bin/uptime
 bin/usleep
 bin/uudecode
 bin/uuencode
+bin/uuidgen
+bin/vendor.qti.hardware.soter@1.0-provision
 bin/vendor_cmd_tool
 bin/vmstat
 bin/vndservice
 bin/vndservicemanager
+bin/watch
 bin/wc
-bin/wcnss_filter
 bin/wcnss_service
 bin/wdsdaemon
 bin/which
 bin/whoami
 bin/wifidisplayhalservice
+bin/wigighalsvc
+bin/wigignpt
+bin/wpa_cli
 bin/xargs
 bin/xtra-daemon
 bin/xtwifi-client
 bin/xtwifi-inet-agent
 bin/xxd
 bin/yes
+bin/zcat
 build.prop
-compatibility_matrix.xml
 default.prop
-etc/Generic/Launcher/default_workspace/default_allapp.xml
-etc/Generic/Launcher/default_workspace/phone_workspace.xml
-etc/ID/ASUS/Launcher/default_workspace/default_allapp.xml
-etc/ID/ASUS/Launcher/default_workspace/phone_workspace.xml
-etc/IN/ASUS/Launcher/default_workspace/default_allapp.xml
-etc/IN/ASUS/Launcher/default_workspace/phone_workspace.xml
-etc/JP/ACJ/Launcher/default_workspace/default_allapp.xml
-etc/JP/ACJ/Launcher/default_workspace/phone_workspace.xml
+etc/IPACM_cfg.xml
 etc/NOTICE.xml.gz
-etc/RU/ASUS/Launcher/default_workspace/default_allapp.xml
-etc/RU/ASUS/Launcher/default_workspace/phone_workspace.xml
-etc/TW/ASUS/Launcher/default_workspace/default_allapp.xml
-etc/TW/ASUS/Launcher/default_workspace/phone_workspace.xml
-etc/US/ASUS/Launcher/default_workspace/default_allapp.xml
-etc/US/ASUS/Launcher/default_workspace/phone_workspace.xml
-etc/WW/ASUS/Launcher/default_workspace/default_allapp.xml
-etc/WW/ASUS/Launcher/default_workspace/phone_workspace.xml
 etc/a2dp_audio_policy_configuration.xml
 etc/acdbdata/MTP/MTP_Bluetooth_cal.acdb
 etc/acdbdata/MTP/MTP_General_cal.acdb
@@ -352,6 +403,7 @@ etc/acdbdata/MTP/msm8952-tasha-snd-card/MTP_WCD9335_Handset_cal.acdb
 etc/acdbdata/MTP/msm8952-tasha-snd-card/MTP_WCD9335_Hdmi_cal.acdb
 etc/acdbdata/MTP/msm8952-tasha-snd-card/MTP_WCD9335_Headset_cal.acdb
 etc/acdbdata/MTP/msm8952-tasha-snd-card/MTP_WCD9335_Speaker_cal.acdb
+etc/acdbdata/MTP/msm8952-tasha-snd-card/MTP_WCD9335_workspaceFile.qwsp
 etc/acdbdata/MTP_PA/MTP_PA_Bluetooth_cal.acdb
 etc/acdbdata/MTP_PA/MTP_PA_General_cal.acdb
 etc/acdbdata/MTP_PA/MTP_PA_Global_cal.acdb
@@ -380,6 +432,7 @@ etc/acdbdata/QRD/QRD_Handset_cal.acdb
 etc/acdbdata/QRD/QRD_Hdmi_cal.acdb
 etc/acdbdata/QRD/QRD_Headset_cal.acdb
 etc/acdbdata/QRD/QRD_Speaker_cal.acdb
+etc/acdbdata/QRD/QRD_workspaceFile.qwsp
 etc/acdbdata/QRD/msm8917-tmo-snd-card/QRD_TMO_Bluetooth_cal.acdb
 etc/acdbdata/QRD/msm8917-tmo-snd-card/QRD_TMO_General_cal.acdb
 etc/acdbdata/QRD/msm8917-tmo-snd-card/QRD_TMO_Global_cal.acdb
@@ -401,9 +454,18 @@ etc/acdbdata/QRD/msm8952-sku2-snd-card/QRD_SKU2_Handset_cal.acdb
 etc/acdbdata/QRD/msm8952-sku2-snd-card/QRD_SKU2_Hdmi_cal.acdb
 etc/acdbdata/QRD/msm8952-sku2-snd-card/QRD_SKU2_Headset_cal.acdb
 etc/acdbdata/QRD/msm8952-sku2-snd-card/QRD_SKU2_Speaker_cal.acdb
+etc/acdbdata/QRD/sdm439-sku1-snd-card/SDM439_SKU1_Bluetooth_cal.acdb
+etc/acdbdata/QRD/sdm439-sku1-snd-card/SDM439_SKU1_General_cal.acdb
+etc/acdbdata/QRD/sdm439-sku1-snd-card/SDM439_SKU1_Global_cal.acdb
+etc/acdbdata/QRD/sdm439-sku1-snd-card/SDM439_SKU1_Handset_cal.acdb
+etc/acdbdata/QRD/sdm439-sku1-snd-card/SDM439_SKU1_Hdmi_cal.acdb
+etc/acdbdata/QRD/sdm439-sku1-snd-card/SDM439_SKU1_Headset_cal.acdb
+etc/acdbdata/QRD/sdm439-sku1-snd-card/SDM439_SKU1_Speaker_cal.acdb
+etc/acdbdata/QRD/sdm439-sku1-snd-card/SDM439_SKU1_workspaceFile.qwsp
 etc/apdr.conf
 etc/audio/audio_policy_configuration.xml
 etc/audio_effects.conf
+etc/audio_effects.xml
 etc/audio_output_policy.conf
 etc/audio_platform_info.xml
 etc/audio_platform_info_extcodec.xml
@@ -473,8 +535,16 @@ etc/cne/wqeclient/ATT/ATT_profile4.xml
 etc/cne/wqeclient/ATT/ATT_profile5.xml
 etc/cne/wqeclient/ATT/ATT_profile6.xml
 etc/cne/wqeclient/ROW/ROW_profile1.xml
+etc/cne/wqeclient/ROW/ROW_profile15.xml
+etc/cne/wqeclient/ROW/ROW_profile16.xml
+etc/cne/wqeclient/ROW/ROW_profile17.xml
+etc/cne/wqeclient/ROW/ROW_profile18.xml
+etc/cne/wqeclient/ROW/ROW_profile19.xml
 etc/cne/wqeclient/ROW/ROW_profile2.xml
+etc/cne/wqeclient/ROW/ROW_profile20.xml
+etc/cne/wqeclient/ROW/ROW_profile21.xml
 etc/cne/wqeclient/ROW/ROW_profile3.xml
+etc/cne/wqeclient/ROW/ROW_profile32.xml
 etc/cne/wqeclient/ROW/ROW_profile4.xml
 etc/cne/wqeclient/ROW/ROW_profile5.xml
 etc/cne/wqeclient/ROW/ROW_profile6.xml
@@ -488,31 +558,42 @@ etc/cne/wqeclient/VZW/VZW_profile6.xml
 etc/data/dsi_config.xml
 etc/data/netmgr_config.xml
 etc/default_volume_tables.xml
-etc/drc/drc_cfg_5.1.txt
-etc/drc/drc_cfg_AZ.txt
 etc/fallback_fonts.xml
 etc/flp.conf
+etc/fs_config_dirs
+etc/fs_config_files
 etc/fstab.qcom
 etc/ftm_test_config
 etc/ftm_test_config_wcd9335
-etc/ftm_test_no_pa_config
 etc/gps.conf
+etc/group
 etc/hbtp/hbtpcfg.dat
 etc/hbtp/hbtpcfg2.dat
 etc/hbtp/hbtpcfg_8917.dat
+etc/hbtp/hbtpcfg_adsp_800s_fhd.dat
 etc/hbtp/hbtpcfg_msm8937_800s_fhd.dat
+etc/hbtp/hbtpcfg_sdm450_801s_fhdp.dat
+etc/hbtp/loader.cfg
 etc/hbtp/qtc800h.bin
 etc/hbtp/qtc800s_dsp.bin
+etc/hbtp/qtc801s_450.bin
+etc/hostapd/hostapd.accept
+etc/hostapd/hostapd.deny
+etc/hostapd/hostapd_default.conf
+etc/init/android.hardware.atrace@1.0-service.rc
 etc/init/android.hardware.audio@2.0-service.rc
 etc/init/android.hardware.bluetooth@1.0-service-qti.rc
 etc/init/android.hardware.camera.provider@2.4-service.rc
-etc/init/android.hardware.configstore@1.0-service.rc
+etc/init/android.hardware.cas@1.1-service.rc
+etc/init/android.hardware.configstore@1.1-service.rc
 etc/init/android.hardware.drm@1.0-service.rc
-etc/init/android.hardware.drm@1.0-service.widevine.rc
+etc/init/android.hardware.drm@1.2-service.clearkey.rc
+etc/init/android.hardware.drm@1.2-service.widevine.rc
 etc/init/android.hardware.gatekeeper@1.0-service-qti.rc
+etc/init/android.hardware.gnss@2.0-service-qti.rc
 etc/init/android.hardware.graphics.allocator@2.0-service.rc
 etc/init/android.hardware.graphics.composer@2.1-service.rc
-etc/init/android.hardware.health@1.0-service.rc
+etc/init/android.hardware.health@2.0-service.rc
 etc/init/android.hardware.keymaster@3.0-service-qti.rc
 etc/init/android.hardware.light@2.0-service.rc
 etc/init/android.hardware.media.omx@1.0-service.rc
@@ -520,35 +601,65 @@ etc/init/android.hardware.memtrack@1.0-service.rc
 etc/init/android.hardware.power@1.0-service.rc
 etc/init/android.hardware.sensors@1.0-service.rc
 etc/init/android.hardware.thermal@1.0-service.rc
-etc/init/android.hardware.usb@1.0-service.rc
 etc/init/android.hardware.vibrator@1.0-service.rc
 etc/init/android.hardware.wifi@1.0-service.rc
+etc/init/cnd.rc
 etc/init/com.qualcomm.qti.wifidisplayhal@1.0-service.rc
+etc/init/dataadpl.rc
+etc/init/dataqti.rc
+etc/init/dpmQmiMgr.rc
 etc/init/hostapd.android.rc
+etc/init/hw/init.amt.rc
+etc/init/hw/init.amt.target.rc
 etc/init/hw/init.msm.usb.configfs.rc
 etc/init/hw/init.qcom.factory.rc
 etc/init/hw/init.qcom.rc
 etc/init/hw/init.qcom.usb.rc
 etc/init/hw/init.target.rc
-etc/init/rild.rc
+etc/init/ims_rtp_daemon.rc
+etc/init/imsdatadaemon.rc
+etc/init/imsqmidaemon.rc
+etc/init/imsrcsd.rc
+etc/init/init-qcril-data.rc
+etc/init/init.qdmastats.rc
+etc/init/init.qti.fm.rc
+etc/init/init.time_daemon.rc
+etc/init/ipacm-diag.rc
+etc/init/ipacm.rc
+etc/init/netmgrd.rc
+etc/init/port-bridge.rc
+etc/init/qcrild.rc
+etc/init/rild.legacy.rc
 etc/init/vendor.display.color@1.0-service.rc
+etc/init/vendor.ims.airtrigger@1.0-service.rc
+etc/init/vendor.ims.airtrigger@1.1-service.rc
+etc/init/vendor.ims.glovemode@1.0-service.rc
 etc/init/vendor.qti.esepowermanager@1.0-service.rc
-etc/init/vendor.qti.gnss@1.0-service.rc
-etc/init/vendor.qti.hardware.iop@1.0-service.rc
-etc/init/vendor.qti.hardware.perf@1.0-service.rc
+etc/init/vendor.qti.hardware.alarm@1.0-service.rc
+etc/init/vendor.qti.hardware.capabilityconfigstore@1.0-service.rc
+etc/init/vendor.qti.hardware.cryptfshw@1.0-service-qti.rc
+etc/init/vendor.qti.hardware.factory@1.0-service.rc
+etc/init/vendor.qti.hardware.perf@2.0-service.rc
 etc/init/vendor.qti.hardware.qdutils_disp@1.0-service-qti.rc
 etc/init/vendor.qti.hardware.qteeconnector@1.0-service.rc
+etc/init/vendor.qti.hardware.soter@1.0-service.rc
 etc/init/vendor.qti.hardware.tui_comm@1.0-service-qti.rc
+etc/init/vendor.qti.hardware.wigig.supptunnel@1.0-service.rc
+etc/init/vendor.rild.legacy.rc
 etc/init/vndservicemanager.rc
 etc/izat.conf
-etc/lm/ReferenceFeature.xml
+etc/lm/AdaptLaunchFeature.xml
 etc/lowi.conf
 etc/media_codecs.xml
+etc/media_codecs_8937_v1.xml
 etc/media_codecs_8956.xml
 etc/media_codecs_google_audio.xml
 etc/media_codecs_google_telephony.xml
 etc/media_codecs_google_video.xml
+etc/media_codecs_google_video_le.xml
 etc/media_codecs_performance.xml
+etc/media_codecs_vendor.xml
+etc/media_codecs_vendor_audio.xml
 etc/media_profiles.xml
 etc/media_profiles_8956.xml
 etc/media_profiles_V1_0.xml
@@ -573,19 +684,25 @@ etc/mixer_paths_wcd9330.xml
 etc/mixer_paths_wcd9335.xml
 etc/mkshrc
 etc/msm_irqbalance.conf
-etc/perf/gamedwhitelist.xml
+etc/passwd
+etc/perf/commonresourceconfigs.xml
 etc/perf/perf-profile0.conf
 etc/perf/perf-profile1.conf
 etc/perf/perfboostsconfig.xml
+etc/perf/perfconfigstore.xml
+etc/perf/targetconfig.xml
+etc/perf/targetresourceconfigs.xml
 etc/permissions/8937/android.hardware.opengles.aep.xml
 etc/permissions/8937/android.hardware.vulkan.compute-0.xml
 etc/permissions/8937/android.hardware.vulkan.level-0.xml
-etc/permissions/8937/android.hardware.vulkan.version-1_0_3.xml
+etc/permissions/8937/android.hardware.vulkan.version-1_1.xml
 etc/permissions/android.hardware.bluetooth.xml
 etc/permissions/android.hardware.bluetooth_le.xml
 etc/permissions/android.hardware.camera.flash-autofocus.xml
 etc/permissions/android.hardware.camera.front.xml
-etc/permissions/android.hardware.ethernet.xml
+etc/permissions/android.hardware.camera.full.xml
+etc/permissions/android.hardware.camera.raw.xml
+etc/permissions/android.hardware.light.xml
 etc/permissions/android.hardware.location.gps.xml
 etc/permissions/android.hardware.opengles.aep.xml
 etc/permissions/android.hardware.sensor.accelerometer.xml
@@ -593,52 +710,45 @@ etc/permissions/android.hardware.sensor.compass.xml
 etc/permissions/android.hardware.sensor.gyroscope.xml
 etc/permissions/android.hardware.sensor.light.xml
 etc/permissions/android.hardware.sensor.proximity.xml
+etc/permissions/android.hardware.sensor.stepcounter.xml
+etc/permissions/android.hardware.sensor.stepdetector.xml
 etc/permissions/android.hardware.telephony.cdma.xml
 etc/permissions/android.hardware.telephony.gsm.xml
+etc/permissions/android.hardware.telephony.ims.xml
 etc/permissions/android.hardware.touchscreen.multitouch.jazzhand.xml
 etc/permissions/android.hardware.usb.accessory.xml
 etc/permissions/android.hardware.usb.host.xml
 etc/permissions/android.hardware.vulkan.compute-0.xml
 etc/permissions/android.hardware.vulkan.level-0.xml
 etc/permissions/android.hardware.vulkan.version-1_0_3.xml
+etc/permissions/android.hardware.vulkan.version-1_1.xml
 etc/permissions/android.hardware.wifi.direct.xml
+etc/permissions/android.hardware.wifi.passpoint.xml
 etc/permissions/android.hardware.wifi.xml
+etc/permissions/android.software.device_id_attestation.xml
+etc/permissions/android.software.ipsec_tunnels.xml
 etc/permissions/android.software.midi.xml
 etc/permissions/android.software.sip.voip.xml
-etc/permissions/android.software.verified_boot.xml
 etc/permissions/handheld_core_hardware.xml
-etc/permissions/wait/android.hardware.sensor.gyroscope.xml
+etc/permissions/vendor.qti.hardware.factory.xml
 etc/public.libraries.txt
-etc/qti-logkit/IMS.dmc
-etc/qti-logkit/audiobasic.dmc
-etc/qti-logkit/gnsslocationlogging.dmc
-etc/qti-logkit/goldenlogmask.dmc
-etc/qti-logkit/qti_logkit_command.xml
-etc/qti-logkit/qti_logkit_config.xml
-etc/qti-logkit/scenarios/IMS.png
-etc/qti-logkit/scenarios/bluetooth.png
-etc/qti-logkit/scenarios/default.png
-etc/qvr/ov7251_640x480_cam_config.xml
-etc/qvr/ov9282_stereo_1280x400_cam_config.xml
-etc/qvr/ov9282_stereo_2560x800_cam_config.xml
-etc/qvr/qvrservice_6dof_config.xml
-etc/qvr/qvrservice_6dof_config_stereo.xml
-etc/qvr/qvrservice_config.txt
 etc/r_submix_audio_policy_configuration.xml
 etc/sap.conf
 etc/sec_config
+etc/seccomp_policy/configstore@1.1.policy
 etc/seccomp_policy/mediacodec.policy
 etc/seccomp_policy/mediaextractor.policy
-etc/selinux/nonplat_file_contexts
-etc/selinux/nonplat_hwservice_contexts
-etc/selinux/nonplat_mac_permissions.xml
-etc/selinux/nonplat_property_contexts
-etc/selinux/nonplat_seapp_contexts
-etc/selinux/nonplat_sepolicy.cil
-etc/selinux/nonplat_service_contexts
+etc/selinux/plat_pub_versioned.cil
 etc/selinux/plat_sepolicy_vers.txt
 etc/selinux/precompiled_sepolicy
-etc/selinux/precompiled_sepolicy.plat_and_mapping.sha256
+etc/selinux/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256
+etc/selinux/precompiled_sepolicy.product_sepolicy_and_mapping.sha256
+etc/selinux/vendor_file_contexts
+etc/selinux/vendor_hwservice_contexts
+etc/selinux/vendor_mac_permissions.xml
+etc/selinux/vendor_property_contexts
+etc/selinux/vendor_seapp_contexts
+etc/selinux/vendor_sepolicy.cil
 etc/selinux/vndservice_contexts
 etc/sensors/hals.conf
 etc/sensors/sensor_def_qcomdev.conf
@@ -647,35 +757,25 @@ etc/sound_trigger_mixer_paths_wcd9306.xml
 etc/sound_trigger_mixer_paths_wcd9330.xml
 etc/sound_trigger_mixer_paths_wcd9335.xml
 etc/sound_trigger_platform_info.xml
-etc/style.cng
-etc/surround_sound_3mic/surround_sound_rec_5.1.cfg
-etc/surround_sound_3mic/surround_sound_rec_AZ.cfg
 etc/thermal-engine.conf
 etc/usb_audio_policy_configuration.xml
+etc/vintf/compatibility_matrix.xml
+etc/vintf/manifest.xml
+etc/vintf/manifest/android.hardware.atrace@1.0-service.xml
+etc/vintf/manifest/android.hardware.cas@1.1-service.xml
+etc/vintf/manifest/android.hardware.gnss@2.0-service-qti.xml
+etc/vintf/manifest/vendor.qti.gnss@3.0-service.xml
 etc/wifi/WCNSS_qcom_cfg.ini
+etc/wifi/aoa_cldb_falcon.bin
+etc/wifi/aoa_cldb_swl14.bin
 etc/wifi/fstman.ini
 etc/wifi/p2p_supplicant_overlay.conf
+etc/wifi/wigig_p2p_supplicant.conf
+etc/wifi/wigig_supplicant.conf
 etc/wifi/wpa_supplicant.conf
 etc/wifi/wpa_supplicant_overlay.conf
-etc/workspace_grid_setting.xml
 etc/xtra_root_cert.pem
 etc/xtwifi.conf
-firmware/8917/cppf.b00
-firmware/8917/cppf.b01
-firmware/8917/cppf.b02
-firmware/8917/cppf.b03
-firmware/8917/cppf.b04
-firmware/8917/cppf.b05
-firmware/8917/cppf.b06
-firmware/8917/cppf.mdt
-firmware/8917/widevine.b00
-firmware/8917/widevine.b01
-firmware/8917/widevine.b02
-firmware/8917/widevine.b03
-firmware/8917/widevine.b04
-firmware/8917/widevine.b05
-firmware/8917/widevine.b06
-firmware/8917/widevine.mdt
 firmware/a225_pfp.fw
 firmware/a225_pm4.fw
 firmware/a225p5_pm4.fw
@@ -685,6 +785,11 @@ firmware/a330_pfp.fw
 firmware/a330_pm4.fw
 firmware/a420_pfp.fw
 firmware/a420_pm4.fw
+firmware/a506_zap.b00
+firmware/a506_zap.b01
+firmware/a506_zap.b02
+firmware/a506_zap.elf
+firmware/a506_zap.mdt
 firmware/a530_gpmu.fw2
 firmware/a530_pfp.fw
 firmware/a530_pm4.fw
@@ -694,6 +799,8 @@ firmware/a530v2_seq.fw2
 firmware/a530v3_gpmu.fw2
 firmware/a530v3_seq.fw2
 firmware/a540_gpmu.fw2
+firmware/a630_gmu.bin
+firmware/a630_sqe.fw
 firmware/cpp_firmware_v1_10_0.fw
 firmware/cpp_firmware_v1_12_0.fw
 firmware/cpp_firmware_v1_1_1.fw
@@ -705,85 +812,72 @@ firmware/cpp_firmware_v1_5_1.fw
 firmware/cpp_firmware_v1_5_2.fw
 firmware/cpp_firmware_v1_6_0.fw
 firmware/cpp_firmware_v1_8_0.fw
-firmware/cppf.b00
-firmware/cppf.b01
-firmware/cppf.b02
-firmware/cppf.b03
-firmware/cppf.b04
-firmware/cppf.b05
-firmware/cppf.b06
-firmware/cppf.mdt
 firmware/leia_pfp_470.fw
 firmware/leia_pm4_470.fw
-firmware/widevine.b00
-firmware/widevine.b01
-firmware/widevine.b02
-firmware/widevine.b03
-firmware/widevine.b04
-firmware/widevine.b05
-firmware/widevine.b06
-firmware/widevine.mdt
 firmware/wlan/prima/WCNSS_qcom_cfg.ini
 firmware/wlan/prima/WCNSS_qcom_wlan_nv.bin
-firmware/wlan/prima/WCNSS_wlan_dictionary.dat
-framework/qti-vzw-ims-internal.jar
-framework/vendor.qti.hardware.alarm-V1.0-java.jar
-framework/vendor.qti.hardware.sensorscalibrate-V1.0-java.jar
-lib/8917/libllvm-qgl.msm8917.so
-lib/8937/libllvm-qgl.so
+lib/android.hardware.audio.common-util.so
+lib/android.hardware.audio.common@4.0-util.so
+lib/android.hardware.audio.common@5.0-util.so
+lib/android.hardware.audio.effect@5.0.so
+lib/android.hardware.camera.provider@2.4-external.so
+lib/android.hardware.camera.provider@2.4-legacy.so
+lib/android.hidl.base@1.0.so
+lib/btaudio_offload_if.so
 lib/camera.device@1.0-impl.so
 lib/camera.device@3.2-impl.so
-lib/com.qualcomm.qti.ant@1.0_vendor.so
-lib/com.qualcomm.qti.bluetooth_audio@1.0_vendor.so
-lib/com.qualcomm.qti.dpm.api@1.0_vendor.so
-lib/com.qualcomm.qti.imscmservice@1.0_vendor.so
+lib/camera.device@3.3-impl.so
+lib/camera.device@3.4-external-impl.so
+lib/camera.device@3.4-impl.so
+lib/camera.device@3.5-external-impl.so
+lib/camera.device@3.5-impl.so
+lib/com.qualcomm.qti.ant@1.0.so
+lib/com.qualcomm.qti.bluetooth_audio@1.0.so
+lib/com.qualcomm.qti.dpm.api@1.0.so
+lib/com.qualcomm.qti.imscmservice@1.0.so
+lib/com.qualcomm.qti.imscmservice@2.0.so
+lib/com.qualcomm.qti.imscmservice@2.1.so
+lib/com.qualcomm.qti.imscmservice@2.2.so
+lib/com.qualcomm.qti.uceservice@2.0.so
+lib/com.qualcomm.qti.uceservice@2.1.so
 lib/com.qualcomm.qti.wifidisplayhal@1.0-halimpl.so
-lib/com.qualcomm.qti.wifidisplayhal@1.0-impl.so
-lib/com.qualcomm.qti.wifidisplayhal@1.0_vendor.so
-lib/com.quicinc.cne.api@1.0.so
-lib/com.quicinc.cne.constants@1.0.so
-lib/com.quicinc.cne.constants@2.0.so
-lib/com.quicinc.cne.server@1.0.so
-lib/com.quicinc.cne.server@2.0.so
 lib/egl/eglSubDriverAndroid.so
-lib/egl/eglsubAndroid.so
 lib/egl/libEGL_adreno.so
-lib/egl/libESXEGL_adreno.so
-lib/egl/libESXGLESv1_CM_adreno.so
-lib/egl/libESXGLESv2_adreno.so
 lib/egl/libGLESv1_CM_adreno.so
 lib/egl/libGLESv2_adreno.so
 lib/egl/libQTapGLES.so
-lib/egl/libRBEGL_adreno.so
-lib/egl/libRBGLESv1_CM_adreno.so
-lib/egl/libRBGLESv2_adreno.so
 lib/egl/libq3dtools_adreno.so
 lib/egl/libq3dtools_esx.so
+lib/ftm_fm_lib.so
 lib/hw/8917/vulkan.msm8917.so
 lib/hw/8937/vulkan.msm8937.so
 lib/hw/activity_recognition.msm8937.so
 lib/hw/android.hardware.audio.effect@2.0-impl.so
+lib/hw/android.hardware.audio.effect@4.0-impl.so
+lib/hw/android.hardware.audio.effect@5.0-impl.so
 lib/hw/android.hardware.audio@2.0-impl.so
+lib/hw/android.hardware.audio@4.0-impl.so
+lib/hw/android.hardware.audio@5.0-impl.so
+lib/hw/android.hardware.bluetooth.audio@2.0-impl.so
 lib/hw/android.hardware.bluetooth@1.0-impl-qti.so
-lib/hw/android.hardware.broadcastradio@1.0-impl.so
 lib/hw/android.hardware.camera.provider@2.4-impl.so
 lib/hw/android.hardware.drm@1.0-impl.so
 lib/hw/android.hardware.gatekeeper@1.0-impl-qti.so
-lib/hw/android.hardware.gnss@1.0-impl-qti.so
+lib/hw/android.hardware.gnss@2.0-impl-qti.so
 lib/hw/android.hardware.graphics.allocator@2.0-impl.so
 lib/hw/android.hardware.graphics.composer@2.1-impl.so
-lib/hw/android.hardware.graphics.mapper@2.0-impl.so
-lib/hw/android.hardware.health@1.0-impl.so
+lib/hw/android.hardware.graphics.mapper@2.0-impl-2.1.so
 lib/hw/android.hardware.keymaster@3.0-impl-qti.so
 lib/hw/android.hardware.light@2.0-impl.so
 lib/hw/android.hardware.memtrack@1.0-impl.so
 lib/hw/android.hardware.power@1.0-impl.so
 lib/hw/android.hardware.renderscript@1.0-impl.so
 lib/hw/android.hardware.sensors@1.0-impl.so
-lib/hw/android.hardware.soundtrigger@2.0-impl.so
-lib/hw/android.hardware.tests.libhwbinder@1.0-impl.so
+lib/hw/android.hardware.soundtrigger@2.1-impl.so
 lib/hw/android.hardware.thermal@1.0-impl.so
 lib/hw/android.hardware.vibrator@1.0-impl.so
+lib/hw/audio.bluetooth.default.so
+lib/hw/audio.bluetooth_qti.default.so
 lib/hw/audio.primary.default.so
 lib/hw/audio.primary.msm8937.so
 lib/hw/audio.r_submix.default.so
@@ -800,40 +894,47 @@ lib/hw/local_time.default.so
 lib/hw/memtrack.msm8937.so
 lib/hw/power.default.so
 lib/hw/power.qcom.so
+lib/hw/sensors.msm8937_64.so
 lib/hw/sound_trigger.primary.msm8937.so
 lib/hw/thermal.msm8937.so
 lib/hw/vendor.qti.esepowermanager@1.0-impl.so
-lib/hw/vendor.qti.gnss@1.0-impl.so
+lib/hw/vendor.qti.gnss@3.0-impl.so
+lib/hw/vendor.qti.hardware.alarm@1.0-impl.so
+lib/hw/vendor.qti.hardware.bluetooth_audio@2.0-impl.so
+lib/hw/vendor.qti.hardware.bluetooth_sar@1.0-impl.so
+lib/hw/vendor.qti.hardware.btconfigstore@1.0-impl.so
+lib/hw/vendor.qti.hardware.capabilityconfigstore@1.0-impl.so
 lib/hw/vendor.qti.hardware.fm@1.0-impl.so
-lib/hw/vendor.qti.hardware.iop@1.0-impl.so
+lib/hw/vendor.qti.hardware.iop@2.0-impl.so
 lib/hw/vendor.qti.hardware.qteeconnector@1.0-impl.so
+lib/hw/vendor.qti.hardware.soter@1.0-impl.so
 lib/hw/vibrator.default.so
 lib/hw/vulkan.msm8937.so
-lib/lib-dplmedia.so
 lib/lib-imsSDP.so
 lib/lib-imscmservice.so
 lib/lib-imsdpl.so
 lib/lib-imsqimf.so
+lib/lib-imsrcs-v2.so
+lib/lib-imsrcsbaseimpl.so
+lib/lib-imsvtcore.so
 lib/lib-imsxml.so
 lib/lib-rtpcommon.so
 lib/lib-rtpcore.so
-lib/lib-rtpdaemoninterface.so
 lib/lib-rtpsl.so
+lib/lib-siputility.so
 lib/lib-uceservice.so
 lib/libAlacSwDec.so
 lib/libApeSwDec.so
 lib/libC2D2.so
 lib/libCB.so
-lib/libDRPlugin.so
-lib/libFIDOKeyProvisioning.so
-lib/libFidoCrypto_vendor.so
+lib/libEGL_adreno.so
 lib/libFlacSwDec.so
+lib/libGPQTEEC_vendor.so
 lib/libGPTEE_vendor.so
 lib/libGPreqcancel.so
 lib/libGPreqcancel_svc.so
 lib/libI420colorconvert.so
 lib/libMpeg4SwEncoder.so
-lib/libONSemiAR1337PdafLibrary.so
 lib/libOmxAacDec.so
 lib/libOmxAacEnc.so
 lib/libOmxAlacDec.so
@@ -847,6 +948,8 @@ lib/libOmxCore.so
 lib/libOmxDsdDec.so
 lib/libOmxEvrcDec.so
 lib/libOmxEvrcEnc.so
+lib/libOmxG711Dec.so
+lib/libOmxG711Enc.so
 lib/libOmxQcelp13Dec.so
 lib/libOmxQcelp13Enc.so
 lib/libOmxSwVdec.so
@@ -864,12 +967,8 @@ lib/libSecureUILib.so
 lib/libStDrvInt.so
 lib/libSubSystemShutdown.so
 lib/libUBWC.so
-lib/libUserAgent.so
-lib/lib_drplugin_server.so
-lib/lib_remote_simlock.so
 lib/libacdb-fts.so
 lib/libacdbloader.so
-lib/libacdbmapper.so
 lib/libacdbrtac.so
 lib/libactuator_ad5816g.so
 lib/libactuator_ad5823.so
@@ -899,11 +998,9 @@ lib/libadpcmdec.so
 lib/libadreno_utils.so
 lib/libadsp_default_listener.so
 lib/libadsprpc.so
-lib/libalarmservice_jni.so
 lib/libalsautils.so
+lib/libaoa.so
 lib/libarcsoft_beautyshot.so
-lib/libarcsoft_face_detection.so
-lib/libarcsoft_face_tracking.so
 lib/libarcsoft_hdr.so
 lib/libarcsoft_night_shot.so
 lib/libarcsoft_nighthawk.so
@@ -913,19 +1010,25 @@ lib/libarcsoft_videostab.so
 lib/libaudcal.so
 lib/libaudio_log_utils.so
 lib/libaudioalsa.so
+lib/libaudioconfigstore.so
 lib/libaudioparsers.so
+lib/libavservices_minijail_vendor.so
 lib/libbase64.so
+lib/libbatching.so
 lib/libbccQTI.so
+lib/libbluetooth_audio_session.so
+lib/libbluetooth_audio_session_qti.so
 lib/libbt-hidlclient.so
-lib/libbt-vendor.so
 lib/libbthost_if.so
 lib/libbtnv.so
 lib/libc2d30-a3xx.so
-lib/libc2d30-a4xx.so
-lib/libc2d30-a5xx.so
 lib/libc2d30_bltlib.so
 lib/libc2dcolorconvert.so
+lib/libcacertclient.so
 lib/libcamera_selfie.so
+lib/libcapiv2svacnn.so
+lib/libcapiv2vop.so
+lib/libcdsp_default_listener.so
 lib/libcdsprpc.so
 lib/libchromaflash.so
 lib/libchromatix_ar1337_1080p_preview_3a.so
@@ -2202,7 +2305,10 @@ lib/libcneapiclient.so
 lib/libcneoplookup.so
 lib/libcneqmiutils.so
 lib/libconfigdb.so
+lib/libcpion.so
 lib/libcppf.so
+lib/libcryptfshwcommon.so
+lib/libcryptfshwhidl.so
 lib/libdataitems.so
 lib/libdiag.so
 lib/libdiagjni.so
@@ -2213,36 +2319,43 @@ lib/libdrm.so
 lib/libdrmfs.so
 lib/libdrmtime.so
 lib/libdrmutils.so
-lib/libdrplugin_client.so
 lib/libdsd2pcm.so
 lib/libdsi_netctrl.so
 lib/libdsutils.so
+lib/libdualcameraddm.so
 lib/libeffects.so
-lib/libevent_observer.so
+lib/libeffectsconfig.so
 lib/libfastcrc.so
 lib/libfastcvadsp_stub.so
 lib/libfastcvopt.so
 lib/libfastrpc_utf_stub.so
-lib/libfeedbackhandler.so
 lib/libflash_pmic.so
-lib/libflp.so
+lib/libgarden.so
+lib/libgcs-calwrapper.so
+lib/libgcs-ipc.so
+lib/libgcs-osal.so
+lib/libgcs.so
 lib/libgdtap.so
-lib/libgeofence.so
+lib/libgeofencing.so
 lib/libgnss.so
 lib/libgnsspps.so
 lib/libgps.utils.so
 lib/libgpu_tonemapper.so
 lib/libgrallocutils.so
 lib/libgsl.so
+lib/libgui_vendor.so
 lib/libhbtpclient.so
 lib/libhbtpdsp.so
 lib/libhbtpfrmwk.so
+lib/libhdcpsrm.so
 lib/libhdr_tm.so
 lib/libhwc2on1adapter.so
+lib/libhwc2onfbadapter.so
 lib/libhypv_intercept.so
 lib/libidl.so
 lib/libizat_client_api.so
 lib/libizat_core.so
+lib/libjnihelper.so
 lib/libjpegdhw.so
 lib/libjpegdmahw.so
 lib/libjpegehw.so
@@ -2251,15 +2364,14 @@ lib/libkeymasterdeviceutils.so
 lib/libkeymasterprovision.so
 lib/libkeymasterutils.so
 lib/liblbs_core.so
+lib/liblistenjni.so
+lib/liblistensoundmodel2.so
+lib/libllvd_smore.so
+lib/libllvd_sw_tnr.so
 lib/libllvm-glnext.so
 lib/libllvm-qcom.so
-lib/libllvm-qgl.so
 lib/libloc_api_v02.so
 lib/libloc_core.so
-lib/libloc_ds_api.so
-lib/libloc_externalDr.so
-lib/libloc_pla.so
-lib/libloc_stub.so
 lib/liblocation_api.so
 lib/liblocationservice.so
 lib/liblocationservice_glue.so
@@ -2268,13 +2380,12 @@ lib/liblowi_wifihal.so
 lib/liblqe.so
 lib/libmdmdetect.so
 lib/libmdsprpc.so
-lib/libmdtv_test_jni.so
+lib/libminksocket.so
+lib/libmiracast.so
 lib/libmm-color-convertor.so
-lib/libmm-disp-apis.so
 lib/libmm-hdcpmgr.so
 lib/libmm-omxcore.so
 lib/libmm-qcamera.so
-lib/libmm-qdcm.so
 lib/libmmcamera2_c2d_module.so
 lib/libmmcamera2_cpp_module.so
 lib/libmmcamera2_dcrf.so
@@ -2441,28 +2552,39 @@ lib/libmmcamera_truly_cmb433_eeprom.so
 lib/libmmcamera_tuning.so
 lib/libmmcamera_tuning_lookup.so
 lib/libmmcamera_ubifocus_lib.so
-lib/libmmi.so
-lib/libmmi_jni.so
 lib/libmmjpeg.so
 lib/libmmjpeg_interface.so
 lib/libmmosal_proprietary.so
 lib/libmmqjpeg_codec.so
 lib/libmmqjpegdma.so
 lib/libmpbase.so
+lib/libmulawdec.so
+lib/libnbaio_mono.so
 lib/libnetmgr.so
+lib/libnetmgr_common.so
+lib/libnetmgr_nr_fusion.so
+lib/libnetmgr_rmnet_ext.so
+lib/libnlnetmgr.so
+lib/liboemaids_vendor.so
 lib/liboemcrypto.so
 lib/libois_lc898122.so
-lib/libomx-dts.so
 lib/liboptizoom.so
 lib/libpdmapper.so
 lib/libpdnotifier.so
+lib/libperfconfig.so
 lib/libperfgluelayer.so
 lib/libperipheral_client.so
 lib/libpvr.so
+lib/libq3dtools_adreno.so
+lib/libqcbor.so
 lib/libqcci_legacy.so
 lib/libqcmaputils.so
+lib/libqcrilFramework.so
+lib/libqcrildatactl.so
 lib/libqdMetaData.so
 lib/libqdi.so
+lib/libqdma.so
+lib/libqdma_file_agent.so
 lib/libqdp.so
 lib/libqdutils.so
 lib/libqisl.so
@@ -2478,24 +2600,23 @@ lib/libqomx_core.so
 lib/libqomx_jpegdec.so
 lib/libqomx_jpegenc.so
 lib/libqomx_jpegenc_pipe.so
+lib/libqrtr.so
+lib/libqsap_sdk.so
 lib/libqservice.so
-lib/libqti-gt-prop.so
+lib/libqsocket.so
 lib/libqti-iopd-client.so
-lib/libqti-iopd.so
 lib/libqti-perfd-client.so
 lib/libqti-perfd.so
-lib/libqti-tests-mod1.so
-lib/libqti-tests-mod2.so
-lib/libqti-tests-mod3.so
-lib/libqti-tests-mod4.so
-lib/libqti-tests-mod5.so
-lib/libqti-tests-mod6.so
 lib/libqti-util.so
 lib/libqti-utils.so
+lib/libqti_vndfwk_detect.so
 lib/libqtigef.so
-lib/libquipc_os_api.so
+lib/libqtikeymaster4.so
+lib/librcc.so
 lib/librecovery_updater_msm.so
+lib/libreference-ril.so
 lib/libremosaic_daemon.so
+lib/libril-qc-hal-qmi.so
 lib/libril-qc-ltedirectdisc.so
 lib/libril-qc-qmi-1.so
 lib/libril-qc-radioconfig.so
@@ -2508,9 +2629,17 @@ lib/librmp.so
 lib/librpmb.so
 lib/librs_adreno.so
 lib/librs_adreno_sha1.so
-lib/libsc-a2xx.so
-lib/libsc-a3xx.so
 lib/libscalar.so
+lib/libscveBlobDescriptor.so
+lib/libscveBlobDescriptor_stub.so
+lib/libscveCommon.so
+lib/libscveCommon_stub.so
+lib/libscveObjectSegmentation.so
+lib/libscveObjectSegmentation_stub.so
+lib/libscveObjectTracker.so
+lib/libscveObjectTracker_stub.so
+lib/libscvePanorama.so
+lib/libscvePanorama_lite.so
 lib/libsdedrm.so
 lib/libsdm-color.so
 lib/libsdm-diag.so
@@ -2526,88 +2655,75 @@ lib/libsensor1.so
 lib/libsensor_reg.so
 lib/libsettings.so
 lib/libsi.so
+lib/libskewknob.so
 lib/libslimclient.so
-lib/libsmemlog.so
 lib/libsmwrapper.so
+lib/libssc_default_listener.so
 lib/libssd.so
+lib/libstagefright_foundation.so
+lib/libstagefright_omx.so
+lib/libstagefright_soft_qtiflacdec.so
+lib/libstagefright_softomx.so
 lib/libstagefrighthw.so
 lib/libstreamparser.so
 lib/libsubsystem_control.so
 lib/libsurround_3mic_proc.so
 lib/libswvdec.so
+lib/libsynergy_loc_api.so
+lib/libsysmon_cdsp_skel.so
 lib/libsystem_health_mon.so
 lib/libthermalclient.so
 lib/libtime_genoff.so
 lib/libtinycompress_vendor.so
 lib/libtinyxml.so
 lib/libtinyxml2_1.so
-lib/libts_detected_face_hal.so
-lib/libts_face_beautify_hal.so
 lib/libtzdrmgenprov.so
 lib/libubifocus.so
-lib/libulp2.so
 lib/libvideoutils.so
+lib/libvndfwk_detect_jni.qti.so
 lib/libvpplibrary.so
-lib/libvpptestutils.so
 lib/libvqzip.so
+lib/libwebrtc_audio_preprocessing.so
 lib/libwfdcommonutils_proprietary.so
 lib/libwfdhaldsmanager.so
 lib/libwfdhdcpcp.so
 lib/libwfdmmservice.so
 lib/libwfdmodulehdcpsession.so
+lib/libwifi-hal-ctrl.so
 lib/libwifi-hal-qcom.so
 lib/libwms.so
 lib/libwpa_client.so
 lib/libwqe.so
-lib/libwvhidl.so
-lib/libxditk_AT.so
-lib/libxditk_ArcSoftMOD.so
-lib/libxditk_ISP.so
 lib/libxml.so
 lib/libxtadapter.so
-lib/libxtwifi_ulp_adaptor.so
+lib/mediacas/libclearkeycasplugin.so
 lib/mediadrm/libdrmclearkeyplugin.so
-lib/mediadrm/libwvdrmengine.so
-lib/mmi_audio.so
-lib/mmi_battery.so
-lib/mmi_bluetooth.so
-lib/mmi_camera.so
-lib/mmi_cpu.so
-lib/mmi_flashlight.so
-lib/mmi_fm.so
-lib/mmi_gps.so
-lib/mmi_headset.so
-lib/mmi_key.so
-lib/mmi_lcd.so
-lib/mmi_light.so
-lib/mmi_memory.so
-lib/mmi_nfc.so
-lib/mmi_power.so
-lib/mmi_sensor.so
-lib/mmi_sim.so
-lib/mmi_storage.so
-lib/mmi_sysinfo.so
-lib/mmi_telephone.so
-lib/mmi_touch.so
-lib/mmi_vibrator.so
-lib/mmi_wifi.so
 lib/modules/pronto/pronto_wlan.ko
 lib/modules/wlan.ko
+lib/qcrild_librilutils.so
+lib/qtibus.so
+lib/qtimutex.so
 lib/rfsa/adsp/libFastRPC_AUE_Forward_skel.so
 lib/rfsa/adsp/libFastRPC_UTF_Forward_Qtc2_skel.so
+lib/rfsa/adsp/libadsp_hvx_add_constant.so
+lib/rfsa/adsp/libadsp_hvx_skel.so
+lib/rfsa/adsp/libadsp_hvx_stats.so
+lib/rfsa/adsp/libadsp_hvx_zzhdr_BGGR.so
+lib/rfsa/adsp/libadsp_hvx_zzhdr_RGGB.so
 lib/rfsa/adsp/libapps_mem_heap.so
 lib/rfsa/adsp/libdspCV_skel.so
-lib/rfsa/adsp/libexternal_dog_skel.so
 lib/rfsa/adsp/libfastcvadsp.so
 lib/rfsa/adsp/libfastcvadsp_skel.so
+lib/rfsa/adsp/libscveBlobDescriptor_skel.so
+lib/rfsa/adsp/libscveObjectSegmentation_skel.so
+lib/rfsa/adsp/libscveT2T_skel.so
 lib/sensor_calibrate.so
 lib/sensors.ssc.so
-lib/soundfx/Library_Version.txt
-lib/soundfx/libarkamys.so
 lib/soundfx/libasphere.so
 lib/soundfx/libaudiopreprocessing.so
 lib/soundfx/libbundlewrapper.so
 lib/soundfx/libdownmix.so
+lib/soundfx/libdynproc.so
 lib/soundfx/libeffectproxy.so
 lib/soundfx/libicepower.so
 lib/soundfx/libldnhncr.so
@@ -2618,96 +2734,172 @@ lib/soundfx/libqcomvoiceprocessing.so
 lib/soundfx/libqcreverb.so
 lib/soundfx/libqcvirt.so
 lib/soundfx/libreverbwrapper.so
-lib/soundfx/libshoebox.so
 lib/soundfx/libvisualizer.so
-lib/vendor.display.color@1.0_vendor.so
-lib/vendor.display.config@1.0_vendor.so
-lib/vendor.display.postproc@1.0_vendor.so
-lib/vendor.qti.esepowermanager@1.0_vendor.so
-lib/vendor.qti.gnss@1.0_vendor.so
+lib/vendor.display.color@1.0.so
+lib/vendor.display.color@1.1.so
+lib/vendor.display.color@1.2.so
+lib/vendor.display.config@1.0.so
+lib/vendor.display.config@1.1.so
+lib/vendor.display.config@1.2.so
+lib/vendor.display.config@1.3.so
+lib/vendor.display.config@1.4.so
+lib/vendor.display.config@1.5.so
+lib/vendor.display.config@1.6.so
+lib/vendor.display.config@1.7.so
+lib/vendor.display.config@1.8.so
+lib/vendor.display.config@1.9.so
+lib/vendor.display.postproc@1.0.so
+lib/vendor.nxp.hardware.nfc@1.0.so
+lib/vendor.nxp.hardware.nfc@1.1.so
+lib/vendor.qti.data.factory@1.0.so
+lib/vendor.qti.data.factory@2.0.so
+lib/vendor.qti.esepowermanager@1.0.so
+lib/vendor.qti.gnss@1.0.so
+lib/vendor.qti.gnss@1.1.so
+lib/vendor.qti.gnss@1.2.so
+lib/vendor.qti.gnss@2.0.so
+lib/vendor.qti.gnss@2.1.so
+lib/vendor.qti.gnss@3.0-service.so
+lib/vendor.qti.gnss@3.0.so
 lib/vendor.qti.hardware.alarm@1.0.so
-lib/vendor.qti.hardware.camera.device@1.0_vendor.so
-lib/vendor.qti.hardware.data.latency@1.0_vendor.so
+lib/vendor.qti.hardware.bluetooth_audio@2.0.so
+lib/vendor.qti.hardware.bluetooth_dun@1.0.so
+lib/vendor.qti.hardware.bluetooth_sar@1.0.so
+lib/vendor.qti.hardware.btconfigstore@1.0.so
+lib/vendor.qti.hardware.cacert@1.0.so
+lib/vendor.qti.hardware.camera.device@1.0.so
+lib/vendor.qti.hardware.capabilityconfigstore@1.0.so
+lib/vendor.qti.hardware.cryptfshw@1.0.so
+lib/vendor.qti.hardware.data.cne.internal.api@1.0.so
+lib/vendor.qti.hardware.data.cne.internal.constants@1.0.so
+lib/vendor.qti.hardware.data.cne.internal.server@1.0.so
+lib/vendor.qti.hardware.data.connection@1.0.so
+lib/vendor.qti.hardware.data.connection@1.1.so
+lib/vendor.qti.hardware.data.dynamicdds@1.0.so
+lib/vendor.qti.hardware.data.iwlan@1.0.so
+lib/vendor.qti.hardware.data.latency@1.0.so
+lib/vendor.qti.hardware.data.qmi@1.0.so
+lib/vendor.qti.hardware.factory@1.0.so
+lib/vendor.qti.hardware.factory@1.1.so
 lib/vendor.qti.hardware.fingerprint@1.0.so
-lib/vendor.qti.hardware.fm@1.0_vendor.so
-lib/vendor.qti.hardware.improvetouch.blobmanager@1.0-service.so
-lib/vendor.qti.hardware.improvetouch.blobmanager@1.0_vendor.so
-lib/vendor.qti.hardware.improvetouch.gesturemanager@1.0-service.so
-lib/vendor.qti.hardware.improvetouch.gesturemanager@1.0_vendor.so
+lib/vendor.qti.hardware.fm@1.0.so
 lib/vendor.qti.hardware.improvetouch.touchcompanion@1.0-service.so
-lib/vendor.qti.hardware.improvetouch.touchcompanion@1.0_vendor.so
-lib/vendor.qti.hardware.iop@1.0_vendor.so
-lib/vendor.qti.hardware.iop@2.0_vendor.so
-lib/vendor.qti.hardware.perf@1.0_vendor.so
-lib/vendor.qti.hardware.qdutils_disp@1.0_vendor.so
-lib/vendor.qti.hardware.qteeconnector@1.0_vendor.so
-lib/vendor.qti.hardware.radio.am@1.0_vendor.so
-lib/vendor.qti.hardware.radio.atcmdfwd@1.0_vendor.so
-lib/vendor.qti.hardware.radio.ims@1.0_vendor.so
-lib/vendor.qti.hardware.radio.lpa@1.0_vendor.so
-lib/vendor.qti.hardware.radio.qcrilhook@1.0_vendor.so
-lib/vendor.qti.hardware.radio.qtiradio@1.0_vendor.so
-lib/vendor.qti.hardware.radio.uim@1.0_vendor.so
-lib/vendor.qti.hardware.radio.uim_remote_client@1.0_vendor.so
-lib/vendor.qti.hardware.radio.uim_remote_server@1.0_vendor.so
+lib/vendor.qti.hardware.improvetouch.touchcompanion@1.0.so
+lib/vendor.qti.hardware.iop@1.0.so
+lib/vendor.qti.hardware.iop@2.0.so
+lib/vendor.qti.hardware.perf@1.0.so
+lib/vendor.qti.hardware.perf@2.0.so
+lib/vendor.qti.hardware.qdutils_disp@1.0.so
+lib/vendor.qti.hardware.qteeconnector@1.0.so
+lib/vendor.qti.hardware.radio.am@1.0.so
+lib/vendor.qti.hardware.radio.atcmdfwd@1.0.so
+lib/vendor.qti.hardware.radio.ims@1.0.so
+lib/vendor.qti.hardware.radio.ims@1.1.so
+lib/vendor.qti.hardware.radio.ims@1.2.so
+lib/vendor.qti.hardware.radio.ims@1.3.so
+lib/vendor.qti.hardware.radio.ims@1.4.so
+lib/vendor.qti.hardware.radio.ims@1.5.so
+lib/vendor.qti.hardware.radio.ims@1.6.so
+lib/vendor.qti.hardware.radio.internal.deviceinfo@1.0.so
+lib/vendor.qti.hardware.radio.lpa@1.0.so
+lib/vendor.qti.hardware.radio.qcrilhook@1.0.so
+lib/vendor.qti.hardware.radio.qtiradio@1.0.so
+lib/vendor.qti.hardware.radio.qtiradio@2.0.so
+lib/vendor.qti.hardware.radio.qtiradio@2.1.so
+lib/vendor.qti.hardware.radio.qtiradio@2.2.so
+lib/vendor.qti.hardware.radio.qtiradio@2.3.so
+lib/vendor.qti.hardware.radio.uim@1.0.so
+lib/vendor.qti.hardware.radio.uim@1.1.so
+lib/vendor.qti.hardware.radio.uim@1.2.so
+lib/vendor.qti.hardware.radio.uim_remote_client@1.0.so
+lib/vendor.qti.hardware.radio.uim_remote_client@1.1.so
+lib/vendor.qti.hardware.radio.uim_remote_server@1.0.so
+lib/vendor.qti.hardware.scve.objecttracker@1.0-adapter-helper.so
+lib/vendor.qti.hardware.scve.objecttracker@1.0.so
+lib/vendor.qti.hardware.scve.panorama@1.0-adapter-helper.so
+lib/vendor.qti.hardware.scve.panorama@1.0.so
+lib/vendor.qti.hardware.seccam@1.0.so
 lib/vendor.qti.hardware.sensorscalibrate@1.0.so
-lib/vendor.qti.hardware.tui_comm@1.0_vendor.so
-lib/vendor.qti.hardware.vpp@1.1_vendor.so
-lib/vendor.qti.imsrtpservice@1.0-service-Impl.so
-lib/vendor.qti.imsrtpservice@1.0_vendor.so
+lib/vendor.qti.hardware.sigma_miracast@1.0-halimpl.so
+lib/vendor.qti.hardware.sigma_miracast@1.0-impl.so
+lib/vendor.qti.hardware.sigma_miracast@1.0.so
+lib/vendor.qti.hardware.soter@1.0.so
+lib/vendor.qti.hardware.tui_comm@1.0.so
+lib/vendor.qti.hardware.vpp@1.1.so
+lib/vendor.qti.hardware.vpp@1.2.so
+lib/vendor.qti.hardware.wifi.hostapd@1.0.so
+lib/vendor.qti.hardware.wifi.hostapd@1.1.so
+lib/vendor.qti.hardware.wifi.supplicant@2.0.so
+lib/vendor.qti.hardware.wifi.supplicant@2.1.so
+lib/vendor.qti.hardware.wigig.netperftuner@1.0.so
+lib/vendor.qti.hardware.wigig.supptunnel@1.0.so
+lib/vendor.qti.ims.callinfo@1.0.so
+lib/vendor.qti.ims.rcsconfig@1.0.so
+lib/vendor.qti.imsrtpservice@2.0.so
+lib/vendor.qti.imsrtpservice@2.1-service-Impl.so
+lib/vendor.qti.imsrtpservice@2.1.so
+lib/vendor.qti.latency@2.0.so
 lib/vendor.qti.voiceprint@1.0.so
-lib64/8917/libllvm-qgl.msm8917.so
-lib64/8937/libllvm-qgl.so
+lib64/android.hardware.audio.common-util.so
+lib64/android.hardware.audio.common@4.0-util.so
+lib64/android.hardware.audio.common@5.0-util.so
+lib64/android.hardware.audio.effect@5.0.so
+lib64/android.hardware.camera.provider@2.4-external.so
+lib64/android.hardware.camera.provider@2.4-legacy.so
+lib64/android.hidl.base@1.0.so
+lib64/btaudio_offload_if.so
 lib64/camera.device@1.0-impl.so
 lib64/camera.device@3.2-impl.so
-lib64/com.qualcomm.qti.ant@1.0_vendor.so
-lib64/com.qualcomm.qti.bluetooth_audio@1.0_vendor.so
-lib64/com.qualcomm.qti.dpm.api@1.0_vendor.so
-lib64/com.qualcomm.qti.imscmservice@1.0_vendor.so
-lib64/com.qualcomm.qti.wifidisplayhal@1.0-halimpl.so
-lib64/com.qualcomm.qti.wifidisplayhal@1.0-impl.so
-lib64/com.qualcomm.qti.wifidisplayhal@1.0_vendor.so
-lib64/com.quicinc.cne.api@1.0.so
-lib64/com.quicinc.cne.constants@1.0.so
-lib64/com.quicinc.cne.constants@2.0.so
-lib64/com.quicinc.cne.server@1.0.so
-lib64/com.quicinc.cne.server@2.0.so
+lib64/camera.device@3.3-impl.so
+lib64/camera.device@3.4-external-impl.so
+lib64/camera.device@3.4-impl.so
+lib64/camera.device@3.5-external-impl.so
+lib64/camera.device@3.5-impl.so
+lib64/com.qualcomm.qti.ant@1.0.so
+lib64/com.qualcomm.qti.bluetooth_audio@1.0.so
+lib64/com.qualcomm.qti.dpm.api@1.0.so
+lib64/com.qualcomm.qti.imscmservice@1.0.so
+lib64/com.qualcomm.qti.imscmservice@2.0.so
+lib64/com.qualcomm.qti.imscmservice@2.1.so
+lib64/com.qualcomm.qti.imscmservice@2.2.so
+lib64/com.qualcomm.qti.uceservice@2.0.so
+lib64/com.qualcomm.qti.uceservice@2.1.so
 lib64/egl/eglSubDriverAndroid.so
-lib64/egl/eglsubAndroid.so
 lib64/egl/libEGL_adreno.so
-lib64/egl/libESXEGL_adreno.so
-lib64/egl/libESXGLESv1_CM_adreno.so
-lib64/egl/libESXGLESv2_adreno.so
 lib64/egl/libGLESv1_CM_adreno.so
 lib64/egl/libGLESv2_adreno.so
 lib64/egl/libQTapGLES.so
-lib64/egl/libRBEGL_adreno.so
-lib64/egl/libRBGLESv1_CM_adreno.so
-lib64/egl/libRBGLESv2_adreno.so
 lib64/egl/libq3dtools_adreno.so
 lib64/egl/libq3dtools_esx.so
+lib64/ftm_fm_lib.so
 lib64/hw/8917/vulkan.msm8917.so
 lib64/hw/8937/vulkan.msm8937.so
 lib64/hw/activity_recognition.msm8937.so
 lib64/hw/android.hardware.audio.effect@2.0-impl.so
+lib64/hw/android.hardware.audio.effect@4.0-impl.so
+lib64/hw/android.hardware.audio.effect@5.0-impl.so
 lib64/hw/android.hardware.audio@2.0-impl.so
+lib64/hw/android.hardware.audio@4.0-impl.so
+lib64/hw/android.hardware.audio@5.0-impl.so
+lib64/hw/android.hardware.bluetooth.audio@2.0-impl.so
 lib64/hw/android.hardware.bluetooth@1.0-impl-qti.so
 lib64/hw/android.hardware.camera.provider@2.4-impl.so
+lib64/hw/android.hardware.drm@1.0-impl.so
 lib64/hw/android.hardware.gatekeeper@1.0-impl-qti.so
-lib64/hw/android.hardware.gnss@1.0-impl-qti.so
+lib64/hw/android.hardware.gnss@2.0-impl-qti.so
 lib64/hw/android.hardware.graphics.allocator@2.0-impl.so
 lib64/hw/android.hardware.graphics.composer@2.1-impl.so
-lib64/hw/android.hardware.graphics.mapper@2.0-impl.so
-lib64/hw/android.hardware.health@1.0-impl.so
+lib64/hw/android.hardware.graphics.mapper@2.0-impl-2.1.so
 lib64/hw/android.hardware.keymaster@3.0-impl-qti.so
 lib64/hw/android.hardware.light@2.0-impl.so
 lib64/hw/android.hardware.memtrack@1.0-impl.so
 lib64/hw/android.hardware.power@1.0-impl.so
 lib64/hw/android.hardware.renderscript@1.0-impl.so
 lib64/hw/android.hardware.sensors@1.0-impl.so
-lib64/hw/android.hardware.tests.libhwbinder@1.0-impl.so
 lib64/hw/android.hardware.thermal@1.0-impl.so
 lib64/hw/android.hardware.vibrator@1.0-impl.so
+lib64/hw/audio.bluetooth.default.so
+lib64/hw/audio.bluetooth_qti.default.so
 lib64/hw/audio.primary.default.so
 lib64/hw/audio.primary.msm8937.so
 lib64/hw/audio.r_submix.default.so
@@ -2723,34 +2915,42 @@ lib64/hw/local_time.default.so
 lib64/hw/memtrack.msm8937.so
 lib64/hw/power.default.so
 lib64/hw/power.qcom.so
+lib64/hw/sensors.msm8937_64.so
 lib64/hw/sound_trigger.primary.msm8937.so
 lib64/hw/thermal.msm8937.so
 lib64/hw/vendor.qti.esepowermanager@1.0-impl.so
-lib64/hw/vendor.qti.gnss@1.0-impl.so
+lib64/hw/vendor.qti.gnss@3.0-impl.so
+lib64/hw/vendor.qti.hardware.alarm@1.0-impl.so
+lib64/hw/vendor.qti.hardware.bluetooth_audio@2.0-impl.so
+lib64/hw/vendor.qti.hardware.bluetooth_sar@1.0-impl.so
+lib64/hw/vendor.qti.hardware.btconfigstore@1.0-impl.so
+lib64/hw/vendor.qti.hardware.capabilityconfigstore@1.0-impl.so
 lib64/hw/vendor.qti.hardware.fm@1.0-impl.so
-lib64/hw/vendor.qti.hardware.iop@1.0-impl.so
+lib64/hw/vendor.qti.hardware.iop@2.0-impl.so
 lib64/hw/vendor.qti.hardware.qteeconnector@1.0-impl.so
+lib64/hw/vendor.qti.hardware.soter@1.0-impl.so
 lib64/hw/vibrator.default.so
 lib64/hw/vulkan.msm8937.so
-lib64/lib-dplmedia.so
 lib64/lib-imsSDP.so
 lib64/lib-imscmservice.so
 lib64/lib-imsdpl.so
 lib64/lib-imsqimf.so
+lib64/lib-imsrcs-v2.so
+lib64/lib-imsrcsbaseimpl.so
+lib64/lib-imsvtcore.so
 lib64/lib-imsxml.so
 lib64/lib-rtpcommon.so
 lib64/lib-rtpcore.so
-lib64/lib-rtpdaemoninterface.so
 lib64/lib-rtpsl.so
+lib64/lib-siputility.so
 lib64/lib-uceservice.so
 lib64/libAlacSwDec.so
 lib64/libApeSwDec.so
 lib64/libC2D2.so
 lib64/libCB.so
-lib64/libDRPlugin.so
-lib64/libFIDOKeyProvisioning.so
-lib64/libFidoCrypto_vendor.so
+lib64/libEGL_adreno.so
 lib64/libFlacSwDec.so
+lib64/libGPQTEEC_vendor.so
 lib64/libGPTEE_vendor.so
 lib64/libGPreqcancel.so
 lib64/libGPreqcancel_svc.so
@@ -2768,6 +2968,8 @@ lib64/libOmxApeDecSw.so
 lib64/libOmxCore.so
 lib64/libOmxEvrcDec.so
 lib64/libOmxEvrcEnc.so
+lib64/libOmxG711Dec.so
+lib64/libOmxG711Enc.so
 lib64/libOmxQcelp13Dec.so
 lib64/libOmxQcelp13Enc.so
 lib64/libOmxSwVdec.so
@@ -2784,34 +2986,37 @@ lib64/libSecureUILib.so
 lib64/libStDrvInt.so
 lib64/libSubSystemShutdown.so
 lib64/libUBWC.so
-lib64/libUserAgent.so
-lib64/lib_drplugin_server.so
-lib64/lib_remote_simlock.so
 lib64/libacdb-fts.so
 lib64/libacdbloader.so
-lib64/libacdbmapper.so
 lib64/libacdbrtac.so
+lib64/libadaptlaunch.so
 lib64/libadiertac.so
 lib64/libadreno_utils.so
 lib64/libadsp_default_listener.so
 lib64/libadsprpc.so
-lib64/libalarmservice_jni.so
 lib64/libalsautils.so
+lib64/libaoa.so
+lib64/libappclassifier.so
 lib64/libaudcal.so
 lib64/libaudio_log_utils.so
 lib64/libaudioalsa.so
+lib64/libaudioconfigstore.so
 lib64/libaudioparsers.so
 lib64/libbase64.so
+lib64/libbatching.so
 lib64/libbccQTI.so
+lib64/libbluetooth_audio_session.so
+lib64/libbluetooth_audio_session_qti.so
 lib64/libbt-hidlclient.so
-lib64/libbt-vendor.so
 lib64/libbthost_if.so
 lib64/libbtnv.so
 lib64/libc2d30-a3xx.so
-lib64/libc2d30-a4xx.so
-lib64/libc2d30-a5xx.so
 lib64/libc2d30_bltlib.so
 lib64/libc2dcolorconvert.so
+lib64/libcacertclient.so
+lib64/libcapiv2svacnn.so
+lib64/libcapiv2vop.so
+lib64/libcdsp_default_listener.so
 lib64/libcdsprpc.so
 lib64/libcld80211.so
 lib64/libcne.so
@@ -2819,6 +3024,9 @@ lib64/libcneapiclient.so
 lib64/libcneoplookup.so
 lib64/libcneqmiutils.so
 lib64/libconfigdb.so
+lib64/libcpion.so
+lib64/libcryptfshwcommon.so
+lib64/libcryptfshwhidl.so
 lib64/libdataitems.so
 lib64/libdiag.so
 lib64/libdiagjni.so
@@ -2828,19 +3036,24 @@ lib64/libdrm.so
 lib64/libdrmfs.so
 lib64/libdrmtime.so
 lib64/libdrmutils.so
-lib64/libdrplugin_client.so
 lib64/libdsi_netctrl.so
 lib64/libdsutils.so
+lib64/libdualcameraddm.so
 lib64/libeffects.so
-lib64/libevent_observer.so
+lib64/libeffectsconfig.so
 lib64/libfastcrc.so
 lib64/libfastcvadsp_stub.so
 lib64/libfastcvopt.so
 lib64/libfastrpc_utf_stub.so
-lib64/libfeedbackhandler.so
-lib64/libflp.so
+lib64/libgameoptfeature.so
+lib64/libgarden.so
+lib64/libgarden_haltests_e2e.so
+lib64/libgcs-calwrapper.so
+lib64/libgcs-ipc.so
+lib64/libgcs-osal.so
+lib64/libgcs.so
 lib64/libgdtap.so
-lib64/libgeofence.so
+lib64/libgeofencing.so
 lib64/libgnss.so
 lib64/libgnsspps.so
 lib64/libgps.utils.so
@@ -2850,12 +3063,17 @@ lib64/libgsl.so
 lib64/libhbtpclient.so
 lib64/libhbtpdsp.so
 lib64/libhbtpfrmwk.so
+lib64/libhdcpsrm.so
 lib64/libhdr_tm.so
 lib64/libhwc2on1adapter.so
+lib64/libhwc2onfbadapter.so
+lib64/libhwminijail.so
 lib64/libhypv_intercept.so
 lib64/libidl.so
+lib64/libipanat.so
 lib64/libizat_client_api.so
 lib64/libizat_core.so
+lib64/libjnihelper.so
 lib64/libjson.so
 lib64/libkeymasterdeviceutils.so
 lib64/libkeymasterprovision.so
@@ -2864,15 +3082,12 @@ lib64/libkeystore-engine-wifi-hidl.so
 lib64/libkeystore-wifi-hidl.so
 lib64/liblbs_core.so
 lib64/liblearningmodule.so
+lib64/liblistenjni.so
+lib64/liblistensoundmodel2.so
 lib64/libllvm-glnext.so
 lib64/libllvm-qcom.so
-lib64/libllvm-qgl.so
 lib64/libloc_api_v02.so
 lib64/libloc_core.so
-lib64/libloc_ds_api.so
-lib64/libloc_externalDr.so
-lib64/libloc_pla.so
-lib64/libloc_stub.so
 lib64/liblocation_api.so
 lib64/liblocationservice.so
 lib64/liblocationservice_glue.so
@@ -2881,13 +3096,13 @@ lib64/liblowi_wifihal.so
 lib64/liblqe.so
 lib64/libmdmdetect.so
 lib64/libmdsprpc.so
-lib64/libmdtv_test_jni.so
+lib64/libmeters-ns.so
 lib64/libmeters.so
+lib64/libminksocket.so
+lib64/libmiracast.so
 lib64/libmm-color-convertor.so
-lib64/libmm-disp-apis.so
 lib64/libmm-hdcpmgr.so
 lib64/libmm-omxcore.so
-lib64/libmm-qdcm.so
 lib64/libmmcamera2_frame_algorithm.so
 lib64/libmmcamera2_is.so
 lib64/libmmcamera2_q3a_core.so
@@ -2895,21 +3110,36 @@ lib64/libmmcamera2_stats_algorithm.so
 lib64/libmmcamera_dbg.so
 lib64/libmmcamera_tintless_algo.so
 lib64/libmmcamera_tintless_bg_pca_algo.so
-lib64/libmmi.so
-lib64/libmmi_jni.so
 lib64/libmmosal_proprietary.so
-lib64/libmylcdtest.so
+lib64/libmulawdec.so
+lib64/libnbaio_mono.so
+lib64/libnetfilter_conntrack.so
 lib64/libnetmgr.so
+lib64/libnetmgr_common.so
+lib64/libnetmgr_nr_fusion.so
+lib64/libnetmgr_rmnet_ext.so
+lib64/libnfnetlink.so
+lib64/libnlnetmgr.so
+lib64/liboemaids_vendor.so
+lib64/liboemcrypto.so
+lib64/liboffloadhal.so
 lib64/liboptizoom.so
 lib64/libpdmapper.so
 lib64/libpdnotifier.so
+lib64/libperfconfig.so
 lib64/libperfgluelayer.so
 lib64/libperipheral_client.so
 lib64/libpvr.so
+lib64/libq3dtools_adreno.so
+lib64/libqcbor.so
 lib64/libqcci_legacy.so
 lib64/libqcmaputils.so
+lib64/libqcrilFramework.so
+lib64/libqcrildatactl.so
 lib64/libqdMetaData.so
 lib64/libqdi.so
+lib64/libqdma.so
+lib64/libqdma_file_agent.so
 lib64/libqdp.so
 lib64/libqdutils.so
 lib64/libqisl.so
@@ -2921,24 +3151,23 @@ lib64/libqmi_common_so.so
 lib64/libqmi_csi.so
 lib64/libqmi_encdec.so
 lib64/libqmiservices.so
+lib64/libqrtr.so
+lib64/libqsap_sdk.so
 lib64/libqservice.so
-lib64/libqti-gt-prop.so
+lib64/libqsocket.so
 lib64/libqti-iopd-client.so
-lib64/libqti-iopd.so
 lib64/libqti-perfd-client.so
 lib64/libqti-perfd.so
-lib64/libqti-tests-mod1.so
-lib64/libqti-tests-mod2.so
-lib64/libqti-tests-mod3.so
-lib64/libqti-tests-mod4.so
-lib64/libqti-tests-mod5.so
-lib64/libqti-tests-mod6.so
 lib64/libqti-util.so
 lib64/libqti-utils.so
+lib64/libqti_vndfwk_detect.so
 lib64/libqtigef.so
-lib64/libquipc_os_api.so
+lib64/libqtikeymaster4.so
+lib64/librcc.so
 lib64/librecovery_updater_msm.so
+lib64/libreference-ril.so
 lib64/libreffeature.so
+lib64/libril-qc-hal-qmi.so
 lib64/libril-qc-ltedirectdisc.so
 lib64/libril-qc-qmi-1.so
 lib64/libril-qc-radioconfig.so
@@ -2951,9 +3180,17 @@ lib64/librmp.so
 lib64/librpmb.so
 lib64/librs_adreno.so
 lib64/librs_adreno_sha1.so
-lib64/libsc-a2xx.so
-lib64/libsc-a3xx.so
 lib64/libscalar.so
+lib64/libscveBlobDescriptor.so
+lib64/libscveBlobDescriptor_stub.so
+lib64/libscveCommon.so
+lib64/libscveCommon_stub.so
+lib64/libscveObjectSegmentation.so
+lib64/libscveObjectSegmentation_stub.so
+lib64/libscveObjectTracker.so
+lib64/libscveObjectTracker_stub.so
+lib64/libscvePanorama.so
+lib64/libscvePanorama_lite.so
 lib64/libsdedrm.so
 lib64/libsdm-color.so
 lib64/libsdm-diag.so
@@ -2967,73 +3204,57 @@ lib64/libsecureui_svcsock.so
 lib64/libseemore.so
 lib64/libsensor1.so
 lib64/libsensor_reg.so
+lib64/libsensorndkbridge.so
 lib64/libsettings.so
 lib64/libsi.so
+lib64/libskewknob.so
 lib64/libslimclient.so
-lib64/libsmemlog.so
+lib64/libssc_default_listener.so
 lib64/libssd.so
+lib64/libstagefright_soft_qtiflacdec.so
+lib64/libstagefright_softomx.so
 lib64/libstagefrighthw.so
 lib64/libstreamparser.so
 lib64/libsubsystem_control.so
 lib64/libswvdec.so
+lib64/libsynergy_loc_api.so
+lib64/libsysmon_cdsp_skel.so
 lib64/libsystem_health_mon.so
 lib64/libthermalclient.so
 lib64/libthermalioctl.so
 lib64/libtime_genoff.so
+lib64/libtinycompress.so
 lib64/libtinycompress_vendor.so
 lib64/libtinyxml.so
 lib64/libtinyxml2_1.so
-lib64/libts_detected_face_hal.so
-lib64/libts_face_beautify_hal.so
 lib64/libtzdrmgenprov.so
 lib64/libubifocus.so
-lib64/libulp2.so
 lib64/libvideoutils.so
+lib64/libvndfwk_detect_jni.qti.so
 lib64/libvpplibrary.so
-lib64/libvpptestutils.so
-lib64/libwfdcommonutils_proprietary.so
-lib64/libwfdhaldsmanager.so
+lib64/libwebrtc_audio_preprocessing.so
 lib64/libwfdhdcpcp.so
-lib64/libwfdmmservice.so
-lib64/libwfdmodulehdcpsession.so
+lib64/libwifi-hal-ctrl.so
 lib64/libwifi-hal-qcom.so
 lib64/libwifi-hal.so
 lib64/libwms.so
 lib64/libwpa_client.so
 lib64/libwqe.so
+lib64/libwvhidl.so
 lib64/libxml.so
 lib64/libxtadapter.so
-lib64/libxtwifi_ulp_adaptor.so
+lib64/mediacas/libclearkeycasplugin.so
 lib64/mediadrm/libdrmclearkeyplugin.so
-lib64/mediadrm/libwvdrmengine.so
-lib64/mmi_audio.so
-lib64/mmi_battery.so
-lib64/mmi_bluetooth.so
-lib64/mmi_cpu.so
-lib64/mmi_flashlight.so
-lib64/mmi_fm.so
-lib64/mmi_gps.so
-lib64/mmi_headset.so
-lib64/mmi_key.so
-lib64/mmi_lcd.so
-lib64/mmi_light.so
-lib64/mmi_memory.so
-lib64/mmi_nfc.so
-lib64/mmi_power.so
-lib64/mmi_sensor.so
-lib64/mmi_sim.so
-lib64/mmi_storage.so
-lib64/mmi_sysinfo.so
-lib64/mmi_telephone.so
-lib64/mmi_touch.so
-lib64/mmi_vibrator.so
-lib64/mmi_wifi.so
+lib64/qcrild_librilutils.so
+lib64/qtibus.so
+lib64/qtimutex.so
 lib64/sensor_calibrate.so
 lib64/sensors.ssc.so
 lib64/soundfx/libasphere.so
 lib64/soundfx/libaudiopreprocessing.so
 lib64/soundfx/libbundlewrapper.so
 lib64/soundfx/libdownmix.so
+lib64/soundfx/libdynproc.so
 lib64/soundfx/libeffectproxy.so
 lib64/soundfx/libldnhncr.so
 lib64/soundfx/libqcbassboost.so
@@ -3043,51 +3264,121 @@ lib64/soundfx/libqcomvoiceprocessing.so
 lib64/soundfx/libqcreverb.so
 lib64/soundfx/libqcvirt.so
 lib64/soundfx/libreverbwrapper.so
-lib64/soundfx/libshoebox.so
 lib64/soundfx/libvisualizer.so
-lib64/vendor.display.color@1.0_vendor.so
-lib64/vendor.display.config@1.0_vendor.so
-lib64/vendor.display.postproc@1.0_vendor.so
-lib64/vendor.qti.esepowermanager@1.0_vendor.so
-lib64/vendor.qti.gnss@1.0_vendor.so
+lib64/vendor.display.color@1.0.so
+lib64/vendor.display.color@1.1.so
+lib64/vendor.display.color@1.2.so
+lib64/vendor.display.config@1.0.so
+lib64/vendor.display.config@1.1.so
+lib64/vendor.display.config@1.2.so
+lib64/vendor.display.config@1.3.so
+lib64/vendor.display.config@1.4.so
+lib64/vendor.display.config@1.5.so
+lib64/vendor.display.config@1.6.so
+lib64/vendor.display.config@1.7.so
+lib64/vendor.display.config@1.8.so
+lib64/vendor.display.config@1.9.so
+lib64/vendor.display.postproc@1.0.so
+lib64/vendor.nxp.hardware.nfc@1.0.so
+lib64/vendor.nxp.hardware.nfc@1.1.so
+lib64/vendor.qti.data.factory@1.0.so
+lib64/vendor.qti.data.factory@2.0.so
+lib64/vendor.qti.esepowermanager@1.0.so
+lib64/vendor.qti.gnss@1.0.so
+lib64/vendor.qti.gnss@1.1.so
+lib64/vendor.qti.gnss@1.2.so
+lib64/vendor.qti.gnss@2.0.so
+lib64/vendor.qti.gnss@2.1.so
+lib64/vendor.qti.gnss@3.0-service.so
+lib64/vendor.qti.gnss@3.0.so
 lib64/vendor.qti.hardware.alarm@1.0.so
-lib64/vendor.qti.hardware.camera.device@1.0_vendor.so
-lib64/vendor.qti.hardware.data.latency@1.0_vendor.so
+lib64/vendor.qti.hardware.bluetooth_audio@2.0.so
+lib64/vendor.qti.hardware.bluetooth_dun@1.0.so
+lib64/vendor.qti.hardware.bluetooth_sar@1.0.so
+lib64/vendor.qti.hardware.btconfigstore@1.0.so
+lib64/vendor.qti.hardware.cacert@1.0.so
+lib64/vendor.qti.hardware.camera.device@1.0.so
+lib64/vendor.qti.hardware.capabilityconfigstore@1.0.so
+lib64/vendor.qti.hardware.cryptfshw@1.0.so
+lib64/vendor.qti.hardware.data.cne.internal.api@1.0.so
+lib64/vendor.qti.hardware.data.cne.internal.constants@1.0.so
+lib64/vendor.qti.hardware.data.cne.internal.server@1.0.so
+lib64/vendor.qti.hardware.data.connection@1.0.so
+lib64/vendor.qti.hardware.data.connection@1.1.so
+lib64/vendor.qti.hardware.data.dynamicdds@1.0.so
+lib64/vendor.qti.hardware.data.iwlan@1.0.so
+lib64/vendor.qti.hardware.data.latency@1.0.so
+lib64/vendor.qti.hardware.data.qmi@1.0.so
+lib64/vendor.qti.hardware.factory@1.0.so
+lib64/vendor.qti.hardware.factory@1.1.so
 lib64/vendor.qti.hardware.fingerprint@1.0.so
-lib64/vendor.qti.hardware.fm@1.0_vendor.so
-lib64/vendor.qti.hardware.improvetouch.blobmanager@1.0-service.so
-lib64/vendor.qti.hardware.improvetouch.blobmanager@1.0_vendor.so
-lib64/vendor.qti.hardware.improvetouch.gesturemanager@1.0-service.so
-lib64/vendor.qti.hardware.improvetouch.gesturemanager@1.0_vendor.so
+lib64/vendor.qti.hardware.fm@1.0.so
 lib64/vendor.qti.hardware.improvetouch.touchcompanion@1.0-service.so
-lib64/vendor.qti.hardware.improvetouch.touchcompanion@1.0_vendor.so
-lib64/vendor.qti.hardware.iop@1.0_vendor.so
-lib64/vendor.qti.hardware.iop@2.0_vendor.so
-lib64/vendor.qti.hardware.perf@1.0_vendor.so
-lib64/vendor.qti.hardware.qdutils_disp@1.0_vendor.so
-lib64/vendor.qti.hardware.qteeconnector@1.0_vendor.so
-lib64/vendor.qti.hardware.radio.am@1.0_vendor.so
-lib64/vendor.qti.hardware.radio.atcmdfwd@1.0_vendor.so
-lib64/vendor.qti.hardware.radio.ims@1.0_vendor.so
-lib64/vendor.qti.hardware.radio.lpa@1.0_vendor.so
-lib64/vendor.qti.hardware.radio.qcrilhook@1.0_vendor.so
-lib64/vendor.qti.hardware.radio.qtiradio@1.0_vendor.so
-lib64/vendor.qti.hardware.radio.uim@1.0_vendor.so
-lib64/vendor.qti.hardware.radio.uim_remote_client@1.0_vendor.so
-lib64/vendor.qti.hardware.radio.uim_remote_server@1.0_vendor.so
+lib64/vendor.qti.hardware.improvetouch.touchcompanion@1.0.so
+lib64/vendor.qti.hardware.iop@1.0.so
+lib64/vendor.qti.hardware.iop@2.0.so
+lib64/vendor.qti.hardware.perf@1.0.so
+lib64/vendor.qti.hardware.perf@2.0.so
+lib64/vendor.qti.hardware.qdutils_disp@1.0.so
+lib64/vendor.qti.hardware.qteeconnector@1.0.so
+lib64/vendor.qti.hardware.radio.am@1.0.so
+lib64/vendor.qti.hardware.radio.atcmdfwd@1.0.so
+lib64/vendor.qti.hardware.radio.ims@1.0.so
+lib64/vendor.qti.hardware.radio.ims@1.1.so
+lib64/vendor.qti.hardware.radio.ims@1.2.so
+lib64/vendor.qti.hardware.radio.ims@1.3.so
+lib64/vendor.qti.hardware.radio.ims@1.4.so
+lib64/vendor.qti.hardware.radio.ims@1.5.so
+lib64/vendor.qti.hardware.radio.ims@1.6.so
+lib64/vendor.qti.hardware.radio.internal.deviceinfo@1.0.so
+lib64/vendor.qti.hardware.radio.lpa@1.0.so
+lib64/vendor.qti.hardware.radio.qcrilhook@1.0.so
+lib64/vendor.qti.hardware.radio.qtiradio@1.0.so
+lib64/vendor.qti.hardware.radio.qtiradio@2.0.so
+lib64/vendor.qti.hardware.radio.qtiradio@2.1.so
+lib64/vendor.qti.hardware.radio.qtiradio@2.2.so
+lib64/vendor.qti.hardware.radio.qtiradio@2.3.so
+lib64/vendor.qti.hardware.radio.uim@1.0.so
+lib64/vendor.qti.hardware.radio.uim@1.1.so
+lib64/vendor.qti.hardware.radio.uim@1.2.so
+lib64/vendor.qti.hardware.radio.uim_remote_client@1.0.so
+lib64/vendor.qti.hardware.radio.uim_remote_client@1.1.so
+lib64/vendor.qti.hardware.radio.uim_remote_server@1.0.so
+lib64/vendor.qti.hardware.scve.objecttracker@1.0-adapter-helper.so
+lib64/vendor.qti.hardware.scve.objecttracker@1.0.so
+lib64/vendor.qti.hardware.scve.panorama@1.0-adapter-helper.so
+lib64/vendor.qti.hardware.scve.panorama@1.0.so
+lib64/vendor.qti.hardware.seccam@1.0.so
 lib64/vendor.qti.hardware.sensorscalibrate@1.0.so
-lib64/vendor.qti.hardware.tui_comm@1.0_vendor.so
-lib64/vendor.qti.hardware.vpp@1.1_vendor.so
-lib64/vendor.qti.hardware.wifi.supplicant@1.0_vendor.so
-lib64/vendor.qti.imsrtpservice@1.0-service-Impl.so
-lib64/vendor.qti.imsrtpservice@1.0_vendor.so
+lib64/vendor.qti.hardware.sigma_miracast@1.0-halimpl.so
+lib64/vendor.qti.hardware.sigma_miracast@1.0-impl.so
+lib64/vendor.qti.hardware.sigma_miracast@1.0.so
+lib64/vendor.qti.hardware.soter@1.0.so
+lib64/vendor.qti.hardware.tui_comm@1.0.so
+lib64/vendor.qti.hardware.vpp@1.1.so
+lib64/vendor.qti.hardware.vpp@1.2.so
+lib64/vendor.qti.hardware.wifi.hostapd@1.0.so
+lib64/vendor.qti.hardware.wifi.hostapd@1.1.so
+lib64/vendor.qti.hardware.wifi.supplicant@2.0.so
+lib64/vendor.qti.hardware.wifi.supplicant@2.1.so
+lib64/vendor.qti.hardware.wigig.netperftuner@1.0.so
+lib64/vendor.qti.hardware.wigig.supptunnel@1.0.so
+lib64/vendor.qti.ims.callinfo@1.0.so
+lib64/vendor.qti.ims.rcsconfig@1.0.so
+lib64/vendor.qti.imsrtpservice@2.0.so
+lib64/vendor.qti.imsrtpservice@2.1-service-Impl.so
+lib64/vendor.qti.imsrtpservice@2.1.so
+lib64/vendor.qti.latency@2.0.so
 lib64/vendor.qti.voiceprint@1.0.so
-manifest.xml
-media/LMspeed_508.emd
-media/PFFprec_600.emd
+odm/etc/build.prop
 overlay/OptInAppOverlay/OptInAppOverlay.apk
-package/CTA/.preloadspec
 radio/qcril_database/qcril.db
+radio/qcril_database/upgrade/0_initial.sql
+radio/qcril_database/upgrade/1_version_intro.sql
+radio/qcril_database/upgrade/2_version_add_wps_config.sql
+radio/qcril_database/upgrade/3_version_update_wps_config.sql
+radio/qcril_database/upgrade/4_version_update_ecc_table.sql
+radio/qcril_database/upgrade/5_version_update_ecc_table.sql
 rfs/apq/gnss/hlos
 rfs/apq/gnss/ramdumps
 rfs/apq/gnss/readonly/firmware
@@ -3100,6 +3391,11 @@ rfs/mdm/adsp/readonly/firmware
 rfs/mdm/adsp/readonly/vendor/firmware
 rfs/mdm/adsp/readwrite
 rfs/mdm/adsp/shared
+rfs/mdm/cdsp/hlos
+rfs/mdm/cdsp/ramdumps
+rfs/mdm/cdsp/readonly/firmware
+rfs/mdm/cdsp/readwrite
+rfs/mdm/cdsp/shared
 rfs/mdm/mpss/hlos
 rfs/mdm/mpss/ramdumps
 rfs/mdm/mpss/readonly/firmware
@@ -3122,6 +3418,12 @@ rfs/msm/adsp/readonly/firmware
 rfs/msm/adsp/readonly/vendor/firmware
 rfs/msm/adsp/readwrite
 rfs/msm/adsp/shared
+rfs/msm/cdsp/hlos
+rfs/msm/cdsp/ramdumps
+rfs/msm/cdsp/readonly/firmware
+rfs/msm/cdsp/readonly/vendor/firmware
+rfs/msm/cdsp/readwrite
+rfs/msm/cdsp/shared
 rfs/msm/mpss/hlos
 rfs/msm/mpss/ramdumps
 rfs/msm/mpss/readonly/firmware
@@ -3131,16 +3433,16 @@ rfs/msm/mpss/shared
 rfs/msm/slpi/hlos
 rfs/msm/slpi/ramdumps
 rfs/msm/slpi/readonly/firmware
+rfs/msm/slpi/readonly/vendor/firmware
 rfs/msm/slpi/readwrite
 rfs/msm/slpi/shared
 ueventd.rc
 
-# ----------------------------------------------------------------
-# Symlinks in the stock vendor image (path -> target)
-# ----------------------------------------------------------------
+# ---- symlinks (target) ----
 # bin/acpi -> toybox_vendor
 # bin/base64 -> toybox_vendor
 # bin/basename -> toybox_vendor
+# bin/bc -> toybox_vendor
 # bin/blockdev -> toybox_vendor
 # bin/cal -> toybox_vendor
 # bin/cat -> toybox_vendor
@@ -3158,35 +3460,48 @@ ueventd.rc
 # bin/cpio -> toybox_vendor
 # bin/cut -> toybox_vendor
 # bin/date -> toybox_vendor
-# bin/dd -> toolbox_vendor
+# bin/dd -> toybox_vendor
+# bin/devmem -> toybox_vendor
 # bin/df -> toybox_vendor
+# bin/diff -> toybox_vendor
 # bin/dirname -> toybox_vendor
 # bin/dmesg -> toybox_vendor
 # bin/dos2unix -> toybox_vendor
 # bin/du -> toybox_vendor
 # bin/echo -> toybox_vendor
-# bin/egrep -> grep_vendor
+# bin/egrep -> grep
 # bin/env -> toybox_vendor
 # bin/expand -> toybox_vendor
 # bin/expr -> toybox_vendor
 # bin/fallocate -> toybox_vendor
 # bin/false -> toybox_vendor
-# bin/fgrep -> grep_vendor
+# bin/fgrep -> grep
 # bin/file -> toybox_vendor
 # bin/find -> toybox_vendor
 # bin/flock -> toybox_vendor
+# bin/fmt -> toybox_vendor
 # bin/free -> toybox_vendor
+# bin/fsync -> toybox_vendor
+# bin/getconf -> toybox_vendor
 # bin/getenforce -> toybox_vendor
-# bin/getprop -> toybox_vendor
-# bin/grep -> grep_vendor
+# bin/getevent -> toolbox
+# bin/getprop -> toolbox
 # bin/groups -> toybox_vendor
+# bin/gunzip -> toybox_vendor
+# bin/gzip -> toybox_vendor
 # bin/head -> toybox_vendor
 # bin/hostname -> toybox_vendor
 # bin/hwclock -> toybox_vendor
+# bin/i2cdetect -> toybox_vendor
+# bin/i2cdump -> toybox_vendor
+# bin/i2cget -> toybox_vendor
+# bin/i2cset -> toybox_vendor
+# bin/iconv -> toybox_vendor
 # bin/id -> toybox_vendor
 # bin/ifconfig -> toybox_vendor
 # bin/inotifyd -> toybox_vendor
 # bin/insmod -> toybox_vendor
+# bin/install -> toybox_vendor
 # bin/ionice -> toybox_vendor
 # bin/iorenice -> toybox_vendor
 # bin/kill -> toybox_vendor
@@ -3199,10 +3514,12 @@ ueventd.rc
 # bin/ls -> toybox_vendor
 # bin/lsmod -> toybox_vendor
 # bin/lsof -> toybox_vendor
+# bin/lspci -> toybox_vendor
 # bin/lsusb -> toybox_vendor
 # bin/md5sum -> toybox_vendor
 # bin/microcom -> toybox_vendor
 # bin/mkdir -> toybox_vendor
+# bin/mkfifo -> toybox_vendor
 # bin/mknod -> toybox_vendor
 # bin/mkswap -> toybox_vendor
 # bin/mktemp -> toybox_vendor
@@ -3212,10 +3529,14 @@ ueventd.rc
 # bin/mount -> toybox_vendor
 # bin/mountpoint -> toybox_vendor
 # bin/mv -> toybox_vendor
+# bin/nc -> toybox_vendor
+# bin/netcat -> toybox_vendor
 # bin/netstat -> toybox_vendor
 # bin/nice -> toybox_vendor
 # bin/nl -> toybox_vendor
 # bin/nohup -> toybox_vendor
+# bin/nproc -> toybox_vendor
+# bin/nsenter -> toybox_vendor
 # bin/od -> toybox_vendor
 # bin/paste -> toybox_vendor
 # bin/patch -> toybox_vendor
@@ -3253,6 +3574,7 @@ ueventd.rc
 # bin/stat -> toybox_vendor
 # bin/stop -> toybox_vendor
 # bin/strings -> toybox_vendor
+# bin/stty -> toybox_vendor
 # bin/swapoff -> toybox_vendor
 # bin/swapon -> toybox_vendor
 # bin/sync -> toybox_vendor
@@ -3275,88 +3597,88 @@ ueventd.rc
 # bin/uname -> toybox_vendor
 # bin/uniq -> toybox_vendor
 # bin/unix2dos -> toybox_vendor
+# bin/unlink -> toybox_vendor
+# bin/unshare -> toybox_vendor
 # bin/uptime -> toybox_vendor
 # bin/usleep -> toybox_vendor
 # bin/uudecode -> toybox_vendor
 # bin/uuencode -> toybox_vendor
+# bin/uuidgen -> toybox_vendor
 # bin/vmstat -> toybox_vendor
+# bin/watch -> toybox_vendor
 # bin/wc -> toybox_vendor
 # bin/which -> toybox_vendor
 # bin/whoami -> toybox_vendor
 # bin/xargs -> toybox_vendor
 # bin/xxd -> toybox_vendor
 # bin/yes -> toybox_vendor
-# etc/permissions/android.hardware.opengles.aep.xml -> /factory/android.hardware.opengles.aep.xml
-# etc/permissions/android.hardware.sensor.gyroscope.xml -> /factory/android.hardware.sensor.gyroscope.xml
-# etc/permissions/android.hardware.vulkan.compute-0.xml -> /factory/android.hardware.vulkan.compute-0.xml
-# etc/permissions/android.hardware.vulkan.level-0.xml -> /factory/android.hardware.vulkan.level-0.xml
-# etc/permissions/android.hardware.vulkan.version-1_0_3.xml -> /factory/android.hardware.vulkan.version-1_0_3.xml
-# firmware/cppf.b00 -> /factory/cppf.b00
-# firmware/cppf.b01 -> /factory/cppf.b01
-# firmware/cppf.b02 -> /factory/cppf.b02
-# firmware/cppf.b03 -> /factory/cppf.b03
-# firmware/cppf.b04 -> /factory/cppf.b04
-# firmware/cppf.b05 -> /factory/cppf.b05
-# firmware/cppf.b06 -> /factory/cppf.b06
-# firmware/cppf.mdt -> /factory/cppf.mdt
-# firmware/widevine.b00 -> /factory/widevine.b00
-# firmware/widevine.b01 -> /factory/widevine.b01
-# firmware/widevine.b02 -> /factory/widevine.b02
-# firmware/widevine.b03 -> /factory/widevine.b03
-# firmware/widevine.b04 -> /factory/widevine.b04
-# firmware/widevine.b05 -> /factory/widevine.b05
-# firmware/widevine.b06 -> /factory/widevine.b06
-# firmware/widevine.mdt -> /factory/widevine.mdt
-# firmware/wlan/prima/WCNSS_qcom_cfg.ini -> /data/misc/wifi/WCNSS_qcom_cfg.ini
-# firmware/wlan/prima/WCNSS_qcom_wlan_nv.bin -> /persist/WCNSS_qcom_wlan_nv.bin
-# firmware/wlan/prima/WCNSS_wlan_dictionary.dat -> /persist/WCNSS_wlan_dictionary.dat
-# lib/hw/vulkan.msm8937.so -> /factory/vulkan.msm8937.so
-# lib/libllvm-qgl.so -> /factory/libllvm-qgl.so
+# bin/zcat -> toybox_vendor
+# etc/permissions/android.hardware.opengles.aep.xml -> /mnt/vendor/factory/graphics/android.hardware.opengles.aep.xml
+# etc/permissions/android.hardware.vulkan.compute-0.xml -> /mnt/vendor/factory/graphics/android.hardware.vulkan.compute-0.xml
+# etc/permissions/android.hardware.vulkan.level-0.xml -> /mnt/vendor/factory/graphics/android.hardware.vulkan.level-0.xml
+# etc/permissions/android.hardware.vulkan.version-1_0_3.xml -> /mnt/vendor/factory/graphics/android.hardware.vulkan.version-1_0_3.xml
+# etc/permissions/android.hardware.vulkan.version-1_1.xml -> /mnt/vendor/factory/graphics/android.hardware.vulkan.version-1_1.xml
+# lib/libEGL_adreno.so -> egl/libEGL_adreno.so
+# lib/libq3dtools_adreno.so -> egl/libq3dtools_adreno.so
+# lib/hw/vulkan.msm8937.so -> /mnt/vendor/factory/graphics/vulkan.msm8937.so
 # lib/modules/wlan.ko -> /vendor/lib/modules/pronto/pronto_wlan.ko
-# lib64/hw/vulkan.msm8937.so -> /factory/vulkan.msm8937_64.so
-# lib64/libllvm-qgl.so -> /factory/libllvm-qgl_64.so
-# rfs/apq/gnss/hlos -> /persist/hlos_rfs/shared
+# lib64/libEGL_adreno.so -> egl/libEGL_adreno.so
+# lib64/libq3dtools_adreno.so -> egl/libq3dtools_adreno.so
+# lib64/hw/vulkan.msm8937.so -> /mnt/vendor/factory/graphics/vulkan.msm8937_64.so
+# rfs/apq/gnss/hlos -> /mnt/vendor/persist/hlos_rfs/shared
 # rfs/apq/gnss/ramdumps -> /data/vendor/tombstones/rfs/modem
-# rfs/apq/gnss/readonly/firmware -> /firmware
+# rfs/apq/gnss/readwrite -> /mnt/vendor/persist/rfs/apq/gnss
+# rfs/apq/gnss/shared -> /mnt/vendor/persist/rfs/shared
+# rfs/apq/gnss/readonly/firmware -> /vendor/firmware_mnt
 # rfs/apq/gnss/readonly/vendor/firmware -> /vendor/firmware
-# rfs/apq/gnss/readwrite -> /persist/rfs/apq/gnss
-# rfs/apq/gnss/shared -> /persist/rfs/shared
-# rfs/mdm/adsp/hlos -> /persist/hlos_rfs/shared
+# rfs/mdm/adsp/hlos -> /mnt/vendor/persist/hlos_rfs/shared
 # rfs/mdm/adsp/ramdumps -> /data/vendor/tombstones/rfs/lpass
-# rfs/mdm/adsp/readonly/firmware -> /firmware
+# rfs/mdm/adsp/readwrite -> /mnt/vendor/persist/rfs/mdm/adsp
+# rfs/mdm/adsp/shared -> /mnt/vendor/persist/rfs/shared
+# rfs/mdm/adsp/readonly/firmware -> /vendor/firmware_mnt
 # rfs/mdm/adsp/readonly/vendor/firmware -> /vendor/firmware
-# rfs/mdm/adsp/readwrite -> /persist/rfs/mdm/adsp
-# rfs/mdm/adsp/shared -> /persist/rfs/shared
-# rfs/mdm/mpss/hlos -> /persist/hlos_rfs/shared
+# rfs/mdm/cdsp/hlos -> /mnt/vendor/persist/hlos_rfs/shared
+# rfs/mdm/cdsp/ramdumps -> /data/vendor/tombstones/rfs/cdsp
+# rfs/mdm/cdsp/readwrite -> /mnt/vendor/persist/rfs/mdm/cdsp
+# rfs/mdm/cdsp/shared -> /mnt/vendor/persist/rfs/shared
+# rfs/mdm/cdsp/readonly/firmware -> /vendor/firmware_mnt
+# rfs/mdm/mpss/hlos -> /mnt/vendor/persist/hlos_rfs/shared
 # rfs/mdm/mpss/ramdumps -> /data/vendor/tombstones/rfs/modem
-# rfs/mdm/mpss/readonly/firmware -> /firmware
+# rfs/mdm/mpss/readwrite -> /mnt/vendor/persist/rfs/mdm/mpss
+# rfs/mdm/mpss/shared -> /mnt/vendor/persist/rfs/shared
+# rfs/mdm/mpss/readonly/firmware -> /vendor/firmware_mnt
 # rfs/mdm/mpss/readonly/vendor/firmware -> /vendor/firmware
-# rfs/mdm/mpss/readwrite -> /persist/rfs/mdm/mpss
-# rfs/mdm/mpss/shared -> /persist/rfs/shared
-# rfs/mdm/slpi/hlos -> /persist/hlos_rfs/shared
+# rfs/mdm/slpi/hlos -> /mnt/vendor/persist/hlos_rfs/shared
 # rfs/mdm/slpi/ramdumps -> /data/vendor/tombstones/rfs/slpi
-# rfs/mdm/slpi/readonly/firmware -> /firmware
-# rfs/mdm/slpi/readwrite -> /persist/rfs/mdm/slpi
-# rfs/mdm/slpi/shared -> /persist/rfs/shared
-# rfs/mdm/tn/hlos -> /persist/hlos_rfs/shared
+# rfs/mdm/slpi/readwrite -> /mnt/vendor/persist/rfs/mdm/slpi
+# rfs/mdm/slpi/shared -> /mnt/vendor/persist/rfs/shared
+# rfs/mdm/slpi/readonly/firmware -> /vendor/firmware_mnt
+# rfs/mdm/tn/hlos -> /mnt/vendor/persist/hlos_rfs/shared
 # rfs/mdm/tn/ramdumps -> /data/vendor/tombstones/rfs/tn
-# rfs/mdm/tn/readonly/firmware -> /firmware
-# rfs/mdm/tn/readwrite -> /persist/rfs/mdm/tn
-# rfs/mdm/tn/shared -> /persist/rfs/shared
-# rfs/msm/adsp/hlos -> /persist/hlos_rfs/shared
+# rfs/mdm/tn/readwrite -> /mnt/vendor/persist/rfs/mdm/tn
+# rfs/mdm/tn/shared -> /mnt/vendor/persist/rfs/shared
+# rfs/mdm/tn/readonly/firmware -> /vendor/firmware_mnt
+# rfs/msm/adsp/hlos -> /mnt/vendor/persist/hlos_rfs/shared
 # rfs/msm/adsp/ramdumps -> /data/vendor/tombstones/rfs/lpass
-# rfs/msm/adsp/readonly/firmware -> /firmware
+# rfs/msm/adsp/readwrite -> /mnt/vendor/persist/rfs/msm/adsp
+# rfs/msm/adsp/shared -> /mnt/vendor/persist/rfs/shared
+# rfs/msm/adsp/readonly/firmware -> /vendor/firmware_mnt
 # rfs/msm/adsp/readonly/vendor/firmware -> /vendor/firmware
-# rfs/msm/adsp/readwrite -> /persist/rfs/msm/adsp
-# rfs/msm/adsp/shared -> /persist/rfs/shared
-# rfs/msm/mpss/hlos -> /persist/hlos_rfs/shared
+# rfs/msm/cdsp/hlos -> /mnt/vendor/persist/hlos_rfs/shared
+# rfs/msm/cdsp/ramdumps -> /data/vendor/tombstones/rfs/cdsp
+# rfs/msm/cdsp/readwrite -> /mnt/vendor/persist/rfs/msm/cdsp
+# rfs/msm/cdsp/shared -> /mnt/vendor/persist/rfs/shared
+# rfs/msm/cdsp/readonly/firmware -> /vendor/firmware_mnt
+# rfs/msm/cdsp/readonly/vendor/firmware -> /vendor/firmware
+# rfs/msm/mpss/hlos -> /mnt/vendor/persist/hlos_rfs/shared
 # rfs/msm/mpss/ramdumps -> /data/vendor/tombstones/rfs/modem
-# rfs/msm/mpss/readonly/firmware -> /firmware
+# rfs/msm/mpss/readwrite -> /mnt/vendor/persist/rfs/msm/mpss
+# rfs/msm/mpss/shared -> /mnt/vendor/persist/rfs/shared
+# rfs/msm/mpss/readonly/firmware -> /vendor/firmware_mnt
 # rfs/msm/mpss/readonly/vendor/firmware -> /vendor/firmware
-# rfs/msm/mpss/readwrite -> /persist/rfs/msm/mpss
-# rfs/msm/mpss/shared -> /persist/rfs/shared
-# rfs/msm/slpi/hlos -> /persist/hlos_rfs/shared
+# rfs/msm/slpi/hlos -> /mnt/vendor/persist/hlos_rfs/shared
 # rfs/msm/slpi/ramdumps -> /data/vendor/tombstones/rfs/slpi
-# rfs/msm/slpi/readonly/firmware -> /firmware
-# rfs/msm/slpi/readwrite -> /persist/rfs/msm/slpi
-# rfs/msm/slpi/shared -> /persist/rfs/shared
+# rfs/msm/slpi/readwrite -> /mnt/vendor/persist/rfs/msm/slpi
+# rfs/msm/slpi/shared -> /mnt/vendor/persist/rfs/shared
+# rfs/msm/slpi/readonly/firmware -> /vendor/firmware_mnt
+# rfs/msm/slpi/readonly/vendor/firmware -> /vendor/firmware
